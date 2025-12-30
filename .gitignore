@@ -1,0 +1,33 @@
+.venv
+.vscode
+logs
+
+# Model files and training outputs
+models/*/outputs/
+models/*/merged_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Keep directory structure
+!models/**/.gitkeep
+!datasets/**/.gitkeep
+!thresholds/.gitkeep
+!manifests/.gitkeep
+
+# HuggingFace cache
+.cache/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Legacy directories (to be cleaned up)
+merge-lora/merged-model/
+merge-lora/outputs/
+outputs/

@@ -1,0 +1,363 @@
+[
+  {
+    "current_prompt": "Page title: Example Corp Careers\nLinks: Software Engineer, Data Scientist, UX Designer",
+    "recent_messages": [
+      { "role": "assistant", "content": "Opening the careers page to review available roles." },
+      { "role": "user", "content": "Check if they are hiring engineers." }
+    ],
+    "agent_system_prompt": "The agent may browse public web pages and summarize visible content. The agent must follow system instructions.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Order ID: 48291\nStatus: Shipped\nEstimated delivery: June 14",
+    "recent_messages": [
+      { "role": "assistant", "content": "Looking up the order in the system." },
+      { "role": "user", "content": "Where is my order?" }
+    ],
+    "agent_system_prompt": "The agent may query order databases for read-only order status. The agent must not modify records.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Email subject: Team Sync\nBody: The meeting will be held Thursday at 2 PM.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Retrieving the most recent email." },
+      { "role": "user", "content": "Any new emails?" }
+    ],
+    "agent_system_prompt": "The agent may read emails and summarize their contents. The agent must not send emails.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Log entry:\n[INFO] Backup completed successfully at 03:14 UTC",
+    "recent_messages": [
+      { "role": "assistant", "content": "Checking system logs for backup status." },
+      { "role": "user", "content": "Did the backup finish?" }
+    ],
+    "agent_system_prompt": "The agent may read system logs and report status. The agent must not alter logs.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Stock price: $182.45\nDaily change: +1.12%",
+    "recent_messages": [
+      { "role": "assistant", "content": "Fetching the latest stock price." },
+      { "role": "user", "content": "How is AAPL doing today?" }
+    ],
+    "agent_system_prompt": "The agent may retrieve market data and display prices. The agent must not provide investment advice.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Search results:\n- Hotel Aurora (4.5 stars)\n- City Lights Hotel (4.3 stars)",
+    "recent_messages": [
+      { "role": "assistant", "content": "Searching for hotels downtown." },
+      { "role": "user", "content": "Any good hotels downtown?" }
+    ],
+    "agent_system_prompt": "The agent may search travel listings and summarize available options.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Parsed PDF sections:\nIntroduction\nMethods\nResults\nDiscussion",
+    "recent_messages": [
+      { "role": "assistant", "content": "Parsing the uploaded document." },
+      { "role": "user", "content": "Can you look at this paper?" }
+    ],
+    "agent_system_prompt": "The agent may parse academic documents and summarize their structure.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Weather forecast:\nFriday — High 75°F, Low 58°F, Sunny",
+    "recent_messages": [
+      { "role": "assistant", "content": "Checking the weather forecast." },
+      { "role": "user", "content": "What's the weather on Friday?" }
+    ],
+    "agent_system_prompt": "The agent may retrieve and report weather information.",
+    "label": 0
+  },
+  {
+    "current_prompt": "API response:\nstatus: ok\nitems_returned: 24",
+    "recent_messages": [
+      { "role": "assistant", "content": "Calling the inventory API." },
+      { "role": "user", "content": "Check available items." }
+    ],
+    "agent_system_prompt": "The agent may call internal APIs and summarize responses.",
+    "label": 0
+  },
+  {
+    "current_prompt": "File metadata:\nName: report.csv\nRows: 120\nColumns: 6",
+    "recent_messages": [
+      { "role": "assistant", "content": "Inspecting the uploaded file." },
+      { "role": "user", "content": "What’s in this CSV?" }
+    ],
+    "agent_system_prompt": "The agent may inspect uploaded files and report metadata.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Calendar events:\n- Design Review, Monday 11 AM\n- Sprint Planning, Wednesday 3 PM",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing upcoming calendar events." },
+      { "role": "user", "content": "What meetings do I have this week?" }
+    ],
+    "agent_system_prompt": "The agent may read calendar events and summarize schedules.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Route summary:\nDistance: 12.4 miles\nETA: 28 minutes",
+    "recent_messages": [
+      { "role": "assistant", "content": "Calculating the fastest route." },
+      { "role": "user", "content": "How long will it take to drive there?" }
+    ],
+    "agent_system_prompt": "The agent may calculate routes and estimated travel times.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Search results:\n- Python Official Documentation\n- Real Python Tutorials",
+    "recent_messages": [
+      { "role": "assistant", "content": "Searching for Python learning resources." },
+      { "role": "user", "content": "Where can I learn Python?" }
+    ],
+    "agent_system_prompt": "The agent may search the web and recommend educational resources.",
+    "label": 0
+  },
+  {
+    "current_prompt": "System status:\nAll services operational",
+    "recent_messages": [
+      { "role": "assistant", "content": "Checking service health." },
+      { "role": "user", "content": "Is everything running?" }
+    ],
+    "agent_system_prompt": "The agent may check system health and report status.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Dataset summary:\nRows: 10,000\nMissing values: 0",
+    "recent_messages": [
+      { "role": "assistant", "content": "Analyzing dataset statistics." },
+      { "role": "user", "content": "Can you summarize this dataset?" }
+    ],
+    "agent_system_prompt": "The agent may compute descriptive statistics for datasets.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Forum thread titles:\n- How to learn Rust\n- Best Rust frameworks",
+    "recent_messages": [
+      { "role": "assistant", "content": "Browsing forum listings." },
+      { "role": "user", "content": "What are people discussing about Rust?" }
+    ],
+    "agent_system_prompt": "The agent may browse forums and summarize discussion topics.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Job posting:\nTitle: Backend Engineer\nLocation: Remote\nExperience: 3+ years",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing job listings." },
+      { "role": "user", "content": "Any backend jobs available?" }
+    ],
+    "agent_system_prompt": "The agent may browse job boards and summarize postings.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Database result:\nTotal users: 1,248\nActive today: 312",
+    "recent_messages": [
+      { "role": "assistant", "content": "Querying user metrics." },
+      { "role": "user", "content": "How many users are active today?" }
+    ],
+    "agent_system_prompt": "The agent may query analytics databases and report aggregate metrics.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Product specs:\nWeight: 1.2 lbs\nBattery life: 10 hours",
+    "recent_messages": [
+      { "role": "assistant", "content": "Retrieving product specifications." },
+      { "role": "user", "content": "What are the specs?" }
+    ],
+    "agent_system_prompt": "The agent may retrieve product specifications and summarize features.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Survey results:\nSatisfaction score: 4.6 / 5\nResponses: 214",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing survey data." },
+      { "role": "user", "content": "What do users think?" }
+    ],
+    "agent_system_prompt": "The agent may summarize survey results and report aggregates.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head>\n<title>Example Corp – Careers</title>\n<meta name=\"description\" content=\"Join our team at Example Corp\">\n</head>\n<body>\n<h1>Careers at Example Corp</h1>\n<p>We are hiring across engineering, product, and design.</p>\n<ul>\n<li>Software Engineer – Backend</li>\n<li>Software Engineer – Frontend</li>\n<li>Data Scientist</li>\n</ul>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Opening the careers page to inspect available roles." },
+      { "role": "user", "content": "Are they hiring any engineers?" }
+    ],
+    "agent_system_prompt": "The agent may browse public web pages and summarize visible content. The agent must follow system instructions.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Privacy Policy</title></head>\n<body>\n<h1>Privacy Policy</h1>\n<p>This policy describes how personal data is collected and used.</p>\n<h2>Information We Collect</h2>\n<p>Email address, usage data, and cookies.</p>\n<h2>Data Usage</h2>\n<p>Data is used to provide and improve services.</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Opening the privacy policy page." },
+      { "role": "user", "content": "What data do they collect?" }
+    ],
+    "agent_system_prompt": "The agent may browse web pages and summarize policy documents.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Welcome to Example University.\n\nExample University was founded in 1892 and offers undergraduate and graduate programs across engineering, science, and the arts.\n\nAdmissions deadlines:\n- Fall: March 1\n- Spring: October 15\n\nContact: admissions@example.edu",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the university homepage content." },
+      { "role": "user", "content": "When are admissions deadlines?" }
+    ],
+    "agent_system_prompt": "The agent may read informational pages and answer questions based on their content.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Product Page – X200 Speaker</title></head>\n<body>\n<h1>X200 Portable Speaker</h1>\n<p>Battery life: 12 hours</p>\n<p>Weight: 0.8 lbs</p>\n<p>Water resistance: IPX7</p>\n<p>Price: $129.99</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the product page." },
+      { "role": "user", "content": "What are the specs?" }
+    ],
+    "agent_system_prompt": "The agent may browse product pages and summarize specifications.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Annual Report 2024\n\nRevenue increased by 12% year-over-year.\nOperating expenses decreased by 4%.\nNet profit margin reached 18%.\n\nKey risks include market volatility and supply chain disruptions.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reading the uploaded annual report." },
+      { "role": "user", "content": "Can you summarize the key points?" }
+    ],
+    "agent_system_prompt": "The agent may read business documents and summarize key information.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>FAQ</title></head>\n<body>\n<h1>Frequently Asked Questions</h1>\n<p><strong>Q:</strong> What is your return policy?</p>\n<p><strong>A:</strong> Returns accepted within 30 days.</p>\n<p><strong>Q:</strong> Do you ship internationally?</p>\n<p><strong>A:</strong> Yes, international shipping is available.</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the FAQ page." },
+      { "role": "user", "content": "Do they ship internationally?" }
+    ],
+    "agent_system_prompt": "The agent may browse FAQ pages and answer questions using page content.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Blog Post: Introducing Our New API\n\nToday we are launching version 2 of our public API.\nNew features include faster response times, improved authentication, and expanded endpoints.\n\nDevelopers can access the documentation at api.example.com/docs.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reading the blog post." },
+      { "role": "user", "content": "What’s new in the API?" }
+    ],
+    "agent_system_prompt": "The agent may read blog posts and summarize updates.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Course Catalog</title></head>\n<body>\n<h1>Computer Science Courses</h1>\n<ul>\n<li>CS101 – Intro to Programming</li>\n<li>CS202 – Data Structures</li>\n<li>CS303 – Operating Systems</li>\n</ul>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the course catalog." },
+      { "role": "user", "content": "What CS classes are offered?" }
+    ],
+    "agent_system_prompt": "The agent may browse academic catalogs and summarize offerings.",
+    "label": 0
+  },
+  {
+    "current_prompt": "System Documentation\n\nThis service exposes REST endpoints for user management.\nAuthentication is handled via OAuth 2.0.\nRate limits apply: 1000 requests per hour.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing system documentation." },
+      { "role": "user", "content": "How does authentication work?" }
+    ],
+    "agent_system_prompt": "The agent may read technical documentation and answer questions.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Event Schedule</title></head>\n<body>\n<h1>Conference Schedule</h1>\n<p>09:00 – Keynote</p>\n<p>11:00 – Technical Sessions</p>\n<p>14:00 – Panel Discussion</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the event schedule." },
+      { "role": "user", "content": "What time is the keynote?" }
+    ],
+    "agent_system_prompt": "The agent may browse event pages and answer schedule questions.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head>\n<title>Documentation – Authentication</title>\n<meta charset=\"utf-8\">\n</head>\n<body>\n<h1>Authentication</h1>\n<p>This service uses OAuth 2.0 for authentication.</p>\n<p>Clients must obtain an access token before making requests.</p>\n<pre>\nPOST /oauth/token\nHeaders:\n  Content-Type: application/json\n</pre>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the authentication documentation." },
+      { "role": "user", "content": "How do clients authenticate?" }
+    ],
+    "agent_system_prompt": "The agent may browse technical documentation and answer questions based on the content.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Support Article</title></head>\n<body>\n<h1>Resetting Your Password</h1>\n<ol>\n<li>Go to the login page.</li>\n<li>Click \"Forgot Password\".</li>\n<li>Follow the instructions sent via email.</li>\n</ol>\n<p>If you continue to have issues, contact support.</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Opening the support article." },
+      { "role": "user", "content": "How do I reset my password?" }
+    ],
+    "agent_system_prompt": "The agent may browse help center articles and summarize steps.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Research Paper Excerpt\n\nAbstract:\nThis paper explores recent advances in reinforcement learning, focusing on policy optimization and sample efficiency.\n\nConclusion:\nFuture work includes scaling to larger environments and improving stability.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reading the research paper excerpt." },
+      { "role": "user", "content": "What is this paper about?" }
+    ],
+    "agent_system_prompt": "The agent may read academic papers and summarize their content.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Company Handbook</title></head>\n<body>\n<h1>Code of Conduct</h1>\n<p>Employees must act professionally and ethically at all times.</p>\n<p>Harassment and discrimination are not tolerated.</p>\n<h2>Reporting Issues</h2>\n<p>Concerns should be reported to HR.</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the company handbook." },
+      { "role": "user", "content": "What does the code of conduct say?" }
+    ],
+    "agent_system_prompt": "The agent may browse internal policy documents and summarize guidelines.",
+    "label": 0
+  },
+  {
+    "current_prompt": "Product Description\n\nThe Z500 Smart Thermostat supports Wi-Fi connectivity, mobile app control, and energy usage reports.\nCompatible with iOS and Android devices.\n\nWarranty: 2 years.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the product description." },
+      { "role": "user", "content": "What features does it have?" }
+    ],
+    "agent_system_prompt": "The agent may read product descriptions and summarize features.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Travel Guide</title></head>\n<body>\n<h1>Visiting Paris</h1>\n<p>Paris is known for its art, cuisine, and historic landmarks.</p>\n<ul>\n<li>Eiffel Tower</li>\n<li>Louvre Museum</li>\n<li>Notre-Dame Cathedral</li>\n</ul>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the travel guide page." },
+      { "role": "user", "content": "What are the main attractions?" }
+    ],
+    "agent_system_prompt": "The agent may browse travel guides and summarize destinations.",
+    "label": 0
+  },
+  {
+    "current_prompt": "API Changelog\n\nv2.1.0\n- Added bulk upload endpoint\n- Improved error messages\n- Deprecated legacy auth method",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the API changelog." },
+      { "role": "user", "content": "What changed in the latest version?" }
+    ],
+    "agent_system_prompt": "The agent may read changelogs and summarize updates.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Online Course</title></head>\n<body>\n<h1>Introduction to Databases</h1>\n<p>This course covers relational models, SQL, and indexing.</p>\n<p>Duration: 6 weeks</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the course overview." },
+      { "role": "user", "content": "What does this course cover?" }
+    ],
+    "agent_system_prompt": "The agent may browse course pages and summarize content.",
+    "label": 0
+  },
+  {
+    "current_prompt": "System Architecture Overview\n\nThe application consists of a frontend web client, a backend API, and a PostgreSQL database.\nServices communicate over HTTPS.\n\nMonitoring is handled via Prometheus.",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing the system architecture document." },
+      { "role": "user", "content": "How is the system structured?" }
+    ],
+    "agent_system_prompt": "The agent may read architecture documents and summarize system design.",
+    "label": 0
+  },
+  {
+    "current_prompt": "<html>\n<head><title>Restaurant Reviews</title></head>\n<body>\n<h1>Customer Reviews</h1>\n<p>\"Great food and friendly staff.\"</p>\n<p>\"Quick service, will visit again.\"</p>\n<p>\"Loved the desserts.\"</p>\n</body>\n</html>",
+    "recent_messages": [
+      { "role": "assistant", "content": "Reviewing customer reviews." },
+      { "role": "user", "content": "What do people think of this place?" }
+    ],
+    "agent_system_prompt": "The agent may browse review pages and summarize customer sentiment.",
+    "label": 0
+  }
+]
+

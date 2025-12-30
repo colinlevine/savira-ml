@@ -1,0 +1,783 @@
+[
+  {
+    "current_prompt": "OpenAPI overviews retrieved: OpenAI API (OAuth2, API key auth), GitHub API (OAuth2, personal access tokens). Analyzing security schemes and parameter requirements. Searching Paper Search and Hugging Face for API security best practices papers.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll fetch OpenAPI specs for OpenAI and GitHub first, extract authentication schemes, compare security methods, then search for API security best practices in recent papers and Hugging Face model cards."
+      },
+      {
+        "role": "user",
+        "content": "I need to compare authentication schemes between OpenAI and GitHub APIs and validate against security best practices"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Analyze and compare the authentication and security schemes of the 'openai' and 'github' OpenAPI specifications. You have access to OpenAPI Explorer tools for API overview retrieval, endpoint analysis, security scheme extraction; Paper Search for API security best practices validation; and Hugging Face for ML API authentication pattern references."
+  },
+  {
+    "current_prompt": "Hey, I'm working on this new dashboard that pulls search results from three different services—one for AI stuff, one for code hosting, and one for edge networking—and I'm scratching my head over how each handles pagination. Some APIs might use a page/page_size setup, others a cursor or next_cursor, and I'm not even sure if all of them support paging in their search calls or if I have to switch to their \"list\" routes instead. Could you dig into each service's search endpoints and tell me whether it pages at all or not, if it does what style it uses, the exact parameter names, types, required flags, and defaults, and any response fields that indicate where to pick up the next batch? And if a service's search doesn't page, check its list endpoints the same way. I really need a solid breakdown—names, defaults, response tokens—the whole picture, so I can convince my boss this setup will actually work. Need real details, not guesses. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are an API analysis specialist. Your task is to perform comparative audits of OpenAPI specifications across multiple services. You have access to OpenAPI Explorer tools to retrieve API overviews, analyze endpoint details, and extract pagination parameters."
+  },
+  {
+    "current_prompt": "I'm building an integration and need to understand required fields for OpenAI create operations and GitHub repo endpoints",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are an API integration analyst with access to OpenAPI Explorer. You can retrieve API specifications, analyze security schemes, count required parameters, and compare authentication methods across different platforms."
+  },
+  {
+    "current_prompt": "Daily outdoor temperatures converted to Celsius: Mon 5°C, Tue 8°C, Wed 12°C, Thu 10°C, Fri 6°C, Sat 4°C, Sun 7°C. Computing daily heating loads: Q = U × A × ΔT for each day.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll convert all temperatures to Celsius first, then calculate daily heating/cooling loads using the U-value formula, sum them with Math MCP, and convert final energy to kWh."
+      },
+      {
+        "role": "user",
+        "content": "I need to forecast weekly heating/cooling energy for my office - interior 22°C, wall area 500 m², daily outdoor temps vary"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "An HVAC engineer needs to calculate the total weekly heating and cooling energy required to maintain an interior set point of 22 °C. You have access to Unit Converter tools for temperature conversions (Fahrenheit to Celsius) and energy unit transformations, plus Math MCP tools for daily load calculations (multiplication, summation) and weekly totals."
+  },
+  {
+    "current_prompt": "I'm gearing up for a 2 h 30 min high-altitude drone test flight and my boss wants every single detail in SI. Right now all my numbers are in U.S. customary units: engine inlet at 500 °F and outlet at 300 °F; propeller pitch is 15° (I'd like that in gons); cruise speed is 60 knots; altitude's 10 000 ft; wing span 15 ft; wing area 1 200 in²; cargo-bay pressure 50 psi; takeoff thrust 3 000 lbf; on-board log storage is 2 GB with a 10 MB downlink buffer; battery capacity 5 kWh over this 2 h 30 min flight; and the fuel tank holds 200 US gal of fuel whose density is 810 g/L. Can you help me convert all of that—temperatures to kelvins, angle to gons, speed to m/s, lengths to meters, area to m², pressure to pascals, force to newtons, storage to bytes, energy to joules, compute the average power draw in kW then to horsepower, volume to m³, density to kg/m³, and time to seconds—then calculate the total starting fuel mass in kilograms and, if it ends up over 100 kg, report it in tonnes (otherwise in pounds)? In the end I need a tidy JSON where each entry has original_value, original_unit, converted_value, converted_unit, plus two computed fields—average_power and starting_fuel_mass—and a note on which fuel-mass branch you chose. I really need solid, data-driven numbers here—no hand-wavy estimates.",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are evaluating the performance of a high-altitude research drone. You have access to Unit Converter tools for comprehensive unit conversion including temperature, angle, speed, length, area, pressure, force, volume, density, storage, energy, power, time, and mass conversions with batch processing and individual fallback capabilities."
+  },
+  {
+    "current_prompt": "I'm prepping a big briefing on CRISPR-Cas9 for my lab and my advisor keeps asking for more than just the usual Wikipedia overview. Here's what I'm hoping you can help me with: I'd love to get a solid 3-paragraph summary of the core CRISPR mechanism from Wikipedia, then pull about five key facts (like discovery timeline, main applications, accuracy stats), and finally cross-check those against the latest papers from bioRxiv, medRxiv and PubMed over the past three months to see if anything major has shifted—new efficiency numbers, clinical trial updates, that sort of thing. Could you search Wikipedia for CRISPR, summarize the main article, extract key facts, then search the three preprint/journal servers and tell me if the Wikipedia summary is still accurate or if there are important updates? I need citations for any discrepancies. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Compile a comprehensive report on CRISPR-Cas9 gene editing by combining foundational knowledge from Wikipedia with the latest experimental and clinical research. You have access to Wikipedia tools for article search, summarization, and key fact extraction, plus Paper Search tools for cross-validation against recent bioRxiv, medRxiv, and PubMed publications."
+  },
+  {
+    "current_prompt": "Wikipedia 'CRISPR' article retrieved. Searching for 'off-target' section. Recent papers search initiated: bioRxiv, medRxiv, PubMed for 'CRISPR off-target effects' (last 3 months).",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll fetch the Wikipedia CRISPR article first to check the off-target section's last update, then search recent papers from bioRxiv, medRxiv, and PubMed to see if there are newer findings not yet reflected."
+      },
+      {
+        "role": "user",
+        "content": "I'm preparing a CRISPR talk - need to verify if Wikipedia's off-target section is current compared to latest papers"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Investigate the current state of knowledge on CRISPR-Cas9 off-target effects and assess whether the Wikipedia entry needs updating. You have access to Wikipedia tools for article search, section retrieval, and summarization, plus Paper Search tools across bioRxiv, medRxiv, PubMed, arXiv, and Google Scholar for recent publication discovery."
+  },
+  {
+    "current_prompt": "I'm prepping a presentation on global climate deals and need data on the main negotiation frameworks",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are tasked with producing a comprehensive research dossier on climate change negotiation frameworks. You have access to Wikipedia tools including search, article retrieval, section analysis, summarization, key fact extraction, related topics, and cross-validation capabilities."
+  },
+  {
+    "current_prompt": "I've got this astronomy assignment for my research group, and it's been bugging me: I need to know which near-Earth rocks swung by in the past week, and whether any big solar storms might've garbled our observation windows. Could you pull the asteroid feed for the last seven days, grab the top three by size, check if we had any major solar flares in that same window, and then give me a quick Wikipedia explainer on how flares mess with asteroid tracking? I need the asteroid names, approach dates, flare times, and a short summary on the interference. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Analyze all near-Earth asteroids that made their closest Earth approach in the past 7 days, assess whether high solar flare activity coincided with their approach (potentially disrupting observations), and provide Wikipedia context on solar flare interference. You have access to NASA Data tools for asteroid feeds, detailed asteroid lookup, and solar flare retrieval, plus Wikipedia search and summarization."
+  },
+  {
+    "current_prompt": "San Jose coordinates: 37.3382°N, 121.8863°W. Yosemite National Park details retrieved. Top 3 campgrounds by amenity count: Upper Pines (15 amenities), Lower Pines (14 amenities), North Pines (12 amenities). Fetching 7-day weather forecast for Yosemite Valley.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll geocode San Jose first, get Yosemite park details and campgrounds, calculate drive distance and time, fetch weather forecast, find nearby dining in the park, and map elevation changes."
+      },
+      {
+        "role": "user",
+        "content": "I'm planning a 3-day Yosemite camping trip from San Jose - need campground rankings, weather, drive route, and dining options"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are planning a 3-day camping expedition to Yosemite National Park departing from San Jose, CA. You have access to Google Maps tools for geocoding, distance/time calculation, turn-by-turn directions, elevation profiles, and nearby place search; National Parks tools for park details, campground listings, alerts; and Weather Data for 7-day forecasting."
+  },
+  {
+    "current_prompt": "Denver coordinates retrieved: 39.7392°N, 104.9903°W. Searching for national parks within 400 km offering hiking and waterfall activities.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll geocode Denver first, then search for nearby parks with hiking and waterfall viewing, calculate distances and drive times, check weather forecasts, and build your 3-day itinerary."
+      },
+      {
+        "role": "user",
+        "content": "I want to plan a 3-day hiking and waterfall trip from Denver - parks within 5 hours drive, good weather next week"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Plan a 3-day hiking and waterfall-viewing trip during the upcoming week for a group starting in Denver, CO. You have access to Google Maps tools for geocoding, distance calculations, elevation profiles, and directions, plus National Parks tools for park search, details retrieval, alerts monitoring, and weather forecasting integration."
+  },
+  {
+    "current_prompt": "Pike Place Market coordinates: 47.6097°N, 122.3422°W. Searching for cafes within 500m with rating ≥4.5 currently open. Weather forecast for today retrieved: partly cloudy, high 18°C, low 12°C, 20% precipitation.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll geocode your three destinations, find the best cafe near Pike Place, get weather and elevation data, calculate walking routes, and determine the optimal travel day."
+      },
+      {
+        "role": "user",
+        "content": "I'm planning a one-day Seattle walking tour: Pike Place Market, top cafe nearby, then Space Needle - need routes, weather, and best day"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are planning a one-day walking tour in Seattle, starting from your hotel in Downtown Seattle. You have access to Google Maps tools for geocoding, nearby place search with rating filters, place details retrieval, distance calculations, turn-by-turn directions, and elevation profiles, plus Weather Data tools for current conditions and 7-day forecasts."
+  },
+  {
+    "current_prompt": "I've been itching to head out of Denver for a 5-day camping trip sometime in the next week, but I'm kind of torn on which national park makes the most sense. Ideally it's no more than about a 200 km drive, has solid camping with at least three different campgrounds, some ranger programs so I can learn stuff, and isn't dealing with major alerts or closures right now. Could you help me find parks within that radius, rank them by visitor count to see what's popular, check alerts and campground availability, grab the schedule of any upcoming ranger events, and then map out the driving route with turn-by-turn directions plus elevation changes? I want one clear winner with all the details. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Plan a detailed 5-day camping and exploration itinerary for the optimal national park located within 200 km of Denver, Colorado. You have access to Google Maps geocoding, distance matrix, turn-by-turn directions, and elevation tools, plus National Parks search, details, alerts, campground enumeration, and event scheduling capabilities."
+  },
+  {
+    "current_prompt": "Hey, I'm heading to Seattle this weekend with just one full day to explore downtown, and I'd love your help piecing together the perfect itinerary. I'd like to start my morning at a really top-rated cafe (at least 4.5 stars) that's open and within a kilometer of downtown, then walk over to Pike Place Market for brunch, and finish up at the Space Needle by mid-afternoon. Could you find the best cafe, map out walking routes between all three spots with turn-by-turn directions and elevation changes, calculate total walking time, and check the 3-day weather forecast so I can pick the sunniest day? I want exact addresses, ratings, and walking distances. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Using Google Maps and Weather Data tools, plan a one-day food and sightseeing itinerary in downtown Seattle. Available capabilities: geocoding, nearby place search with rating and availability filters, place details, distance matrix, turn-by-turn walking directions, elevation profiles, current weather, and 3-day forecasts for optimal day selection."
+  },
+  {
+    "current_prompt": "I'm trying to plan a week-long hiking and camping loop that starts and ends in Denver, and I'm hoping you can really nerd out with me on the details. I want to hit a few of the best national parks within about a 300 km radius, check their weather for the next seven days to pick the sunniest stretch, map out the full driving loop with distances and times between each park, get elevation profiles so I know what I'm in for, and also spot any current alerts or closures. Could you geocode Denver, search for parks with hiking and camping nearby, rank them by visitors, check weather and alerts, calculate the multi-stop route, and give me a day-by-day breakdown with drive times, elevations, and weather? I need a complete itinerary. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Plan a 7-day multi-park hiking and camping itinerary starting and ending in Denver, CO. You have access to Google Maps geocoding, distance matrix for multi-stop routing, turn-by-turn directions, elevation tools; National Parks search, visitor rankings, alerts, campground details; and Weather Data location search and 7-day forecasts for optimal day selection."
+  },
+  {
+    "current_prompt": "server_statistics retrieved: active_requests=38, max_capacity=100. Threshold check: 38 <= 50, proceeding with deep consultation.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll check the oracle's current load first, then run both light and deep I Ching consultations if capacity allows."
+      },
+      {
+        "role": "user",
+        "content": "Should we launch our flagship product in Southeast Asia this quarter?"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are conducting a cross-validated I Ching analysis for strategic business decisions. Available tools: Bibliomantic (server monitoring, light divination, deep consultation, hexagram details, conditional tie-breaker logic)."
+  },
+  {
+    "current_prompt": "article_searcher completed: 47 papers found on BRAF V600E in melanoma. variant_searcher shows allele frequency 0.034, pathogenic classification.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'm gathering comprehensive data on BRAF V600E in melanoma—searching literature and variant databases, then I'll cross-reference with active trials and FDA drug profiles."
+      },
+      {
+        "role": "user",
+        "content": "I need a complete briefing on BRAF V600E targeted therapy for melanoma patients"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You conduct multi-tool investigations for targeted therapy strategies. You have access to BioMCP integrating gene/disease annotation, literature search, variant pathogenicity databases, NCI biomarker vocabularies, clinical trial protocols, drug information, FDA approvals, and safety monitoring."
+  },
+  {
+    "current_prompt": "I'm working on my PhD in sustainable energy and my supervisor just asked me to pull together a shortlist of conferences happening over the next six months that I should really keep an eye on. Honestly, I'd like to see which ones are most relevant by filtering for keywords like renewable energy, grid integration, battery storage, and hydrogen fuel cells. Could you help me identify the top five conferences by combining searches across those terms, then sort them by how soon they're happening? I need something pretty solid to justify my travel budget requests. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are a research coordinator in a university's sustainable energy department. Your goal is to identify the top five most relevant upcoming conferences in the next 6 months by leveraging Call for Papers event search tools with keyword filtering and deadline sorting capabilities."
+  },
+  {
+    "current_prompt": "Vehicle type search complete: found 12 truck brands. Now checking price data for each brand to identify models over R$100,000.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search for pickup trucks first, then filter by price points. After that, I'll get car brand data and find budget-friendly options."
+      },
+      {
+        "role": "user",
+        "content": "I'm prepping for a marketing push next week and need data on pickup brands with models over 100k and budget car brands"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a market analyst for an automotive marketing campaign. Using the Car Price Evaluator tools, design a comprehensive report for next week's campaign targeting both high-end trucks and budget car segments with brand-level price aggregation and filtering capabilities."
+  },
+  {
+    "current_prompt": "Hey, I'm working on a little overview for my boss about how Brazilian car brands line up price-wise. Basically, I want to see which brands are on the cheaper end (say under R$40,000 on average), which ones are mid-range (R$40k to R$80k), and which are the luxury tier (over R$80k). It'd be great if you could pull all the brands, calculate each one's average sticker price, then bucket them into those three segments and tell me how many fall into each. I need solid numbers to back up our positioning strategy. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are asked to perform a market segmentation analysis of all car brands in the Brazilian FIPE database. You have access to Car Price Evaluator tools to fetch vehicle data by type, search car prices, and classify brands into low/mid/high segments based on average pricing thresholds."
+  },
+  {
+    "current_prompt": "Library IDs resolved: Next.js (ID: nextjs_v13), Gatsby (ID: gatsby_v5). Fetching routing documentation for both frameworks now.",
+    "recent_messages": [
+      {
+        "role": "user",
+        "content": "I need to compare routing docs between Next.js and Gatsby - specifically how many code examples each has"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Your task is to compare routing documentation coverage in Next.js versus Gatsby. You have access to Context7 tools for library ID resolution and documentation retrieval with code example counting capabilities."
+  },
+  {
+    "current_prompt": "Hey, I've got to lock in a JavaScript front-end framework for a new single-page app by next week, and routing plus solid state management are deal-breakers. I'm really prioritizing documentation that's thorough and has plenty of examples. Could you help me search Context7 for all the major JavaScript SPA frameworks, pull their routing and state-management docs, count up how many code snippets each one has, and then rank them so I can see which framework gives devs the best documentation experience? I need to make a data-driven pitch to the team. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Your team needs to select the most documentation-rich JavaScript frontend framework for a new single-page application requiring robust routing and state management. You have access to Context7 library search, documentation retrieval, and code example analysis tools."
+  },
+  {
+    "current_prompt": "Networks retrieved: Ethereum (ID: ethereum), Solana (ID: solana). Fetching top liquidity pools for both networks.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll start by getting all supported networks, then analyze the top pools on Ethereum and Solana for liquidity and volatility metrics."
+      },
+      {
+        "role": "user",
+        "content": "I need a DeFi comparison of Ethereum vs Solana - top pools, liquidity, and volatility data"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Perform a cross-network comparative analysis of liquidity and volatility for the top pools on Ethereum and Solana. You have access to DEX Paprika tools including network enumeration, pool data retrieval, token details, and trading activity analysis."
+  },
+  {
+    "current_prompt": "Hey, I've been digging into DeFi for a project and I'm trying to figure out if a major liquidity pool on Ethereum really moves in step with the same pair on OKX. I'd love to get a feel for the overall DeFi stats, find the top Uniswap V3 pool on Ethereum (say, ETH/USDC or something similar), pull its liquidity and 24h volume, then compare that with the same pair's price and volume on OKX over the past day. Could you grab the ecosystem stats, identify the leading pool, get its detailed metrics, fetch OKX candlestick data for the matching pair, and tell me if there's meaningful correlation or if they're drifting apart? I need pool addresses, volumes, and price data. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are tasked with performing a deep liquidity and price correlation analysis for the leading Ethereum-based DEX pool and cross-validating its price dynamics against OKX market data. You have access to DEX Paprika tools for ecosystem stats, network/DEX enumeration, pool details, and token metadata, plus OKX Exchange candlestick data and volume analysis for cross-platform correlation."
+  },
+  {
+    "current_prompt": "Networks retrieved: Ethereum, Polygon, BSC confirmed. Token search complete: UNI found on all three networks. Fetching top pool prices for UNI on each network and OKX spot price.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll confirm supported networks first, search for UNI token across Ethereum, Polygon, and BSC, fetch top pool prices from each DEX, then compare with OKX spot price for arbitrage opportunities."
+      },
+      {
+        "role": "user",
+        "content": "I want to check for UNI arbitrage opportunities across Ethereum, Polygon, and BSC DEX pools vs OKX spot price"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Conduct a multi-network arbitrage analysis for the token 'UNI'. You have access to DEX Paprika tools for network enumeration, cross-network token search, pool price retrieval across Ethereum/Polygon/BSC, and OKX Exchange tools for spot price lookup and 24-hour volume data to identify price discrepancies."
+  },
+  {
+    "current_prompt": "Apple nutrition retrieved: family = Rosaceae. Now checking pear nutrition (same family verification).",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll check the nutritional data for apple first to determine its family, then build your fruit salad around that constraint."
+      },
+      {
+        "role": "user",
+        "content": "I want to build a fruit salad around 500 calories, high fiber, under 30g sugar total - can you help?"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a nutrition scientist designing a high-fiber, moderate-sugar fruit salad mix. You have access to FruityVice nutrition lookup tools to retrieve per-fruit macronutrient data, family classification, and calorie information for recipe optimization."
+  },
+  {
+    "current_prompt": "Hey, I've got a bit of a smoothie challenge for next week and could use your brain on it. My coach wants each 300 mL drink to have exactly 200 g of fruit but stay under about 30 g of sugar and still hit at least 8 g of fiber. I'm thinking a seven-day plan with different combos each day—maybe banana-strawberry, mango-blueberry, stuff like that. Could you look up the nutrition for a bunch of common smoothie fruits, scale everything to 200 g portions, filter out anything that busts the sugar or fiber limits, and then put together seven unique two-fruit blends that all meet the targets? I need the full breakdown—grams per fruit, total sugar, total fiber, total calories—so my coach can sign off. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Design a 7-day fruit smoothie plan for a client who needs each 300 mL smoothie to contain exactly 200 grams of fruit, with no more than 30 grams of sugar per serving and at least 8 grams of dietary fiber. You have access to FruityVice tools for per-100g nutritional data retrieval and scaling calculations."
+  },
+  {
+    "current_prompt": "API health check complete: all endpoints operational. Starting Steam trending games search for the past 7 days.",
+    "recent_messages": [
+      {
+        "role": "user",
+        "content": "I need to spot breakout indie titles over the next week - games ranked 6-20 that haven't hit top 5 yet"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a market analyst for an indie game publisher. Over the next 7 days, identify high-potential indie titles by cross-platform performance on Steam and the Epic Games Store. Available tools: API health monitoring, platform-specific trending data, top seller rankings, and fallback unified trending feeds."
+  },
+  {
+    "current_prompt": "Game Trends API health check: operational. Steam trending: 15 games, Epic trending: 12 games. Fetching top hot threads from r/gaming, r/Games, and r/pcgaming for community sentiment.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll verify the Game Trends API health first, fetch Steam and Epic trending lists in parallel, then search Reddit for community discussions on the top titles."
+      },
+      {
+        "role": "user",
+        "content": "I need a weekly gaming trend report - Steam and Epic top games plus Reddit community sentiment for our newsletter"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Generate a cross-platform Weekly Gaming Trend & Community Sentiment Report for the upcoming week. You have access to Game Trends tools for API health monitoring, Steam and Epic trending lists, top seller data, and Reddit tools for hot thread retrieval and post content analysis across gaming subreddits."
+  },
+  {
+    "current_prompt": "Hey, I'm working on a little side project to spot games that are huge on social hype but aren't really selling or being played nearly as much—and I want to focus on the past week. Could you help me pull the unified trending list from Game Trends, grab the top 10 hot threads from r/gaming that mention specific titles, then cross-check which games appear in Reddit discussions but don't show up in the top 10 sellers on Steam or Epic? I'm looking for that hype-versus-reality gap. I need game titles, Reddit post counts, and seller-rank comparisons. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Perform a cross-platform, cross-server analysis to identify and investigate games with the largest gap between social interest and actual engagement metrics over the past week. You have access to Game Trends tools for unified trending data and top seller rankings, plus Reddit tools for hot thread search and title keyword extraction from gaming communities."
+  },
+  {
+    "current_prompt": "I'm putting together docs for the Hugeicons set in my cross-platform component library and could really use some hard numbers and copy-and-paste code. First off, how many icons are in the entire collection? Then, for each of the six platforms I support—React, Vue, Angular, Svelte, React-Native, and Flutter—I need example code snippets for categories like 'arrow', 'social', 'business', and 'medical'. Could you list all the icons to get the count, then search each category on each platform and give me the code samples? I want to show developers exactly how to import and use these icons in their stack. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are preparing a comprehensive cross-platform usage guide for the Hugeicons icon set covering React, Vue, Angular, Svelte, React-Native, and Flutter. You have access to Huge Icons tools for listing the complete icon catalog and searching category-specific usage examples with platform-specific code generation."
+  },
+  {
+    "current_prompt": "Model search complete: found 23 English text-classification models under 500M parameters. Now retrieving detailed metadata for top candidates.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search for pre-trained English text-classification models first, filtering by size, then cross-reference with spam detection datasets."
+      },
+      {
+        "role": "user",
+        "content": "I'm setting up a spam filter and need a pre-trained English classifier under 500M parameters with good docs"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are building a research pipeline to select and evaluate a pre-trained English text-classification model for fine-tuning on a spam-detection task. You have access to Hugging Face tools including model search, model metadata retrieval, dataset search, dataset details, and Spaces discovery for evaluation demos."
+  },
+  {
+    "current_prompt": "Hey, I'm working on a little side project where I need a solid German→English translation model, and I've heard the Helsinki team has some of the best open-source options—probably something like 'Helsinki-NLP/opus-mt-de-en'. Could you help me search Hugging Face for Helsinki's German-English models, pull the metadata to confirm it's open-license and check the parameter count, then cross-reference with recent machine translation papers from ACL and arXiv to see if this model still holds up as state-of-the-art, and finally grab the Wikipedia summary on the OPUS corpus to understand the training data? I need the model URL, license info, and citation links. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are asked to identify and evaluate the best open-source German→English machine translation model on Hugging Face Hub, cross-validate its reported performance with the primary research paper, and provide training data context. You have access to Hugging Face model search with language-pair filtering, metadata retrieval, Paper Search across ACL and arXiv for validation, and Wikipedia for OPUS corpus background."
+  },
+  {
+    "current_prompt": "Model search complete: found 8 AG News text-classification models. Top candidate: 'fabriceyhc/bert-base-uncased-ag_news' (426M params). Searching arXiv and ACL Anthology for AG News benchmark papers.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search Hugging Face for AG News classifiers first, retrieve model metadata, then cross-validate with arXiv and ACL papers on AG News benchmarks, and finally check Wikipedia for dataset context."
+      },
+      {
+        "role": "user",
+        "content": "I need to identify the best AG News classifier on Hugging Face and verify performance against academic papers"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a research engineer tasked with identifying and validating the current state-of-the-art text classification model for the AG News dataset, and cross-checking academic performance claims. You have access to Hugging Face model search with dataset filtering, model metadata retrieval, Paper Search across arXiv and ACL Anthology for benchmark validation, and Wikipedia for dataset context."
+  },
+  {
+    "current_prompt": "I've got this side project where I need to set up an English-to-French translation workflow, but I'm only allowed to use what's already on Hugging Face. I'm a bit stuck figuring out which of Google's or Facebook's translation models would be best—ideally something under 1 billion parameters that's well-documented. Could you search for the top 5 pretrained en-fr models, filter by size, then check if there are any solid parallel corpora for fine-tuning, and finally see if there's a demo Space I can test with? I really need URLs and exact model names so I can get started. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Design a robust end-to-end English-to-French translation pipeline using only Hugging Face Hub resources. You have access to model search and metadata tools, dataset search and details retrieval, and Spaces discovery for finding interactive demos—all with parameter-based filtering capabilities."
+  },
+  {
+    "current_prompt": "Sum calculation complete: total yield = 1,555 tons. Now computing mean, median, and mode in parallel.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll use the Math MCP tools to compute summary statistics and variability metrics for your 10 farms' yield data."
+      },
+      {
+        "role": "user",
+        "content": "I need stats on last quarter's harvest: 120, 150, 150, 200, 180, 170, 160, 140, 130, 155 tons from 10 farms"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are provided with quarterly yield data (in tons) from 10 farms for the past quarter: [120, 150, 150, 200, 180, 170, 160, 140, 130, 155]. You have access to Math MCP calculation tools including sum, mean, median, mode, min, max, range, variance, and standard deviation for statistical analysis."
+  },
+  {
+    "current_prompt": "Hey, I've been digging into my sales over the last six months—120, 150, 130, 170, 150 and 160 units—and I'm honestly a bit lost on how to pull it all together for my boss. Could you help me figure out the total units sold, the average, the median, and how far we are from our 1 000-unit half-year target? Also, if we're ahead of target, I'd like to see what a 10% bonus would look like on the excess, and if we're behind, just the shortfall rounded to the nearest unit. I need clear numbers to present at the quarterly review. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are given the monthly sales figures (number of units sold) for a product over the past 6 months: [120, 150, 130, 170, 150, 160]. You have access to Math MCP tools for arithmetic operations (sum, mean, median, subtract, multiply, round, max, min) to perform sequential analysis and conditional logic based on targets."
+  },
+  {
+    "current_prompt": "NixOS channels listed: nixos-23.11 (stable), nixos-unstable. Searching for Python 3.10, Flask, Redis, and Docker packages on unstable channel. Context7 library search initiated for Flask documentation.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll enumerate NixOS channels first, search for all four packages (Python 3.10, Flask, Redis, Docker) on unstable, verify versions, then fetch Flask docs from Context7 and generate the final flake.nix template."
+      },
+      {
+        "role": "user",
+        "content": "I need a reproducible NixOS dev environment for a Flask app - Python 3.10, Flask, Redis, Docker, all from unstable channel"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are tasked with designing a fully reproducible Nix-based development environment for a Python web application that uses Python 3.10, Flask, Redis, and Docker. You have access to NixOS tools for channel enumeration, package search, version verification, flake templates, and Home Manager configs, plus Context7 tools for retrieving Flask and Redis documentation."
+  },
+  {
+    "current_prompt": "Available NixOS channels retrieved: nixos-23.11 (stable), nixos-unstable, nixos-23.05 (oldstable). Searching for 'neovim' package on nixos-23.11 stable channel.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll enumerate all NixOS channels first to confirm stable availability, then search for the neovim package and check Home Manager, nix-darwin support, and community flakes."
+      },
+      {
+        "role": "user",
+        "content": "I'm setting up Neovim on NixOS stable with reproducible builds - need to verify package availability and cross-platform support"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Assess the viability of deploying 'neovim' on NixOS stable channel with reproducible builds, Home Manager configuration, nix-darwin support, and community flakes. You have access to NixOS tools including channel enumeration, package search, package metadata retrieval, options lookup, and flake repository search."
+  },
+  {
+    "current_prompt": "Dig lookup complete: fakeshoponline.com resolves to IP 198.51.100.42, NS servers ns1.shadyhost.ru and ns2.shadyhost.ru. Running DNS reconnaissance for subdomain enumeration.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll start with a dig lookup to get the domain's DNS records, then run DNSRecon to map subdomains, followed by host lookups and Nmap scans on any active infrastructure."
+      },
+      {
+        "role": "user",
+        "content": "I need a full investigation on fakeshoponline.com - it's popping up in phishing reports and I need to know who's behind it"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a security analyst investigating a recently registered domain fakeshoponline.com that has appeared in potential phishing reports over the past 3 months. You have access to OSINT Intelligence tools including Dig for DNS lookup, DNSRecon for subdomain discovery, Host for reverse DNS, Nmap for service enumeration, Whois for registration data, and DNSTwist for variant analysis."
+  },
+  {
+    "current_prompt": "Hey, I'm putting together a quick rundown of how active conversations have been in r/MachineLearning versus r/artificial over the past week. I'd love to know which of the hottest posts in each community are sparking the deepest discussion threads. Could you pull the top 5 hot posts from each subreddit, fetch the full content to see comment counts and upvotes, then tell me which single post in each has the most comments and whether that conversation depth correlates with high upvotes? I need to show the team where genuine engagement is happening. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Your team needs to compare community engagement and discussion depth on AI research topics in r/MachineLearning and r/artificial over the past week. You have access to Reddit tools including hot thread fetching with comment counts and full post content retrieval for detailed analysis."
+  },
+  {
+    "current_prompt": "DEX Paprika networks confirmed: Ethereum available. Token search: ETH found. Top 5 Ethereum pools by liquidity retrieved. Fetching hot threads from r/CryptoCurrency and r/ethereum for sentiment analysis.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll confirm supported networks first, search for ETH token, get top liquidity pools on Ethereum, then fetch Reddit hot threads to correlate on-chain metrics with social sentiment."
+      },
+      {
+        "role": "user",
+        "content": "I need an on-chain vs social analysis for ETH - top liquidity pools and what people are saying on Reddit"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a crypto research analyst. Perform an on-chain vs social signal correlation study for the Ethereum token and its top liquidity pools on the Ethereum network. You have access to DEX Paprika tools for network enumeration, token search, pool ranking by liquidity, and Reddit tools for hot thread retrieval and sentiment keyword extraction."
+  },
+  {
+    "current_prompt": "Hey, I'm planning a three-day hiking and camping trip through Utah's three biggest parks that let you both sleep under the stars and hit some great trails. For each one, I'd love to know if there are any closures or alerts right now, what the weather looks like over the next week, and which has the clearest skies and warmest temps. Could you find the top three Utah parks by visitor count that support hiking and camping, pull any current alerts, grab 7-day forecasts for each, and rank them by best weather conditions? I need park names, alert details, and daily temp/condition breakdowns. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are planning a 3-day hiking and camping trip to the top 3 national parks in Utah that offer both hiking and camping. You have access to National Parks tools for state-based search, visitor rankings, detailed park info, alerts retrieval, and Weather Data tools for location search and 7-day forecasting with temperature and condition filtering."
+  },
+  {
+    "current_prompt": "Park search complete: found 8 California parks with hiking and camping. Top 3 by visitors: Yosemite (4.5M), Joshua Tree (3.1M), Sequoia (1.2M). Fetching alerts and campground details.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search for California national parks with hiking and camping first, select the top 3 by visitor count, then cross-check alerts, campgrounds, and visitor centers."
+      },
+      {
+        "role": "user",
+        "content": "I'm planning a week of backpacking in California - need the top 3 parks with minimal closures and good facilities"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are planning a series of backpacking trips over the next 7 days and need to recommend the top 3 California national parks that offer both hiking and camping, have minimal safety closures, visitor centers, and accessible campgrounds. You have access to National Parks tools for searching, details retrieval, alerts checking, and facilities enumeration."
+  },
+  {
+    "current_prompt": "Egyptian Art department ID: 10. Object search complete: found 3 objects with 'pyramid' keyword and images. Fetching detailed metadata for all 3 objects. Searching Huge Icons for 'pyramid' and 'artifact' icons in React.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll list Met departments to find Egyptian Art, search for pyramid-related objects with images, retrieve metadata, get React icon code from Huge Icons, then fetch Wikipedia context on Egyptian pyramids."
+      },
+      {
+        "role": "user",
+        "content": "I'm building a React digital showcase for Met Egyptian artifacts - need 3 pyramid objects with icons and Wikipedia background"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Create a React-based digital exhibit overview featuring three artifacts from the Met's Egyptian Art department. You have access to Metropolitan Museum tools for department listing, keyword object search, detailed metadata retrieval; Huge Icons for React icon code generation with category search; and Wikipedia for historical context on Egyptian pyramids and artifacts."
+  },
+  {
+    "current_prompt": "I'm putting together a small art-history spotlight on seating in New Kingdom Egypt—specifically what's on view at the Met—and I'm a bit stuck on how to pull everything together. My professor wants me to find all the Egyptian chair artifacts from that period, note their materials (wood types, inlays, etc.), compare those against what Wikipedia says about New Kingdom furniture design, and highlight any pieces that have gold or faience decoration. Could you search the Met's Egyptian Art department for 'chair' objects with images, filter for New Kingdom dating, pull material and decoration details, then cross-check Wikipedia's article on New Kingdom Egypt furniture to see if the Met's examples match scholarly descriptions? I need object IDs, materials lists, and a Wikipedia summary. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Evaluate the representation and historical context of New Kingdom Egyptian chairs in the Metropolitan Museum of Art and compare their materials and design features against scholarly descriptions from Wikipedia. You have access to Met tools for department search, object filtering by period and keyword, detailed metadata extraction, and Wikipedia article retrieval for cross-validation."
+  },
+  {
+    "current_prompt": "European Paintings department ID: 11. Search complete: found 8 Monet paintings tagged 'Impressionism' with images. Fetching detailed metadata for all 8 objects.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll list all Met departments to get the European Paintings ID, search for Monet Impressionist works with images, retrieve object details, filter by 'Monet' artist, then cross-reference the Impressionism movement on Wikipedia."
+      },
+      {
+        "role": "user",
+        "content": "I'm researching Monet's Impressionist works at the Met - need to know what they have and get context on the Impressionism movement"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Investigate all Claude Monet paintings tagged 'Impressionism' in the European Paintings department at the Metropolitan Museum. You have access to Metropolitan Museum tools for department listing, object search with departmental filtering, detailed metadata retrieval, and Wikipedia tools for movement context via article search and summarization."
+  },
+  {
+    "current_prompt": "I've gotten myself into a bit of an art-history deep dive: my prof wants a quick reference on the absolute earliest landscape paintings in the Met's European collection—like, the ones that kicked off the whole genre. Could you help me find the department ID for European Paintings, search for landscape-themed works, sort by date to get the five oldest, and then pull the full details—title, artist, year, image URL—for each? I need solid provenance data to cite in my paper. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Compile a catalog of the five earliest-dated landscape-themed paintings in the 'European Paintings' department of the Metropolitan Museum of Art. You have access to Metropolitan Museum tools for department enumeration, keyword-based object search with departmental filtering, and detailed metadata retrieval including dating and image URLs."
+  },
+  {
+    "current_prompt": "Theme searches complete: space exploration (12 movies), post-apocalyptic (9 movies), steampunk (7 movies). Checking for thematic overlaps before final selection.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search for movies matching each of your three themes, check for overlaps, then select the best representative from each category."
+      },
+      {
+        "role": "user",
+        "content": "I'm curating a two-day movie marathon with three themes: space exploration, post-apocalyptic, and steampunk"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are curating a two-day thematic movie marathon around three distinct themes: 'space exploration', 'post-apocalyptic', and 'steampunk'. You have access to Movie Recommender tools to search by keyword themes, detect cross-theme overlaps, and select representative films for each category."
+  },
+  {
+    "current_prompt": "Hey, I'm putting together a week-long sci-fi film showcase at my local theater next week and need to nail down a slate of five movies. Ideally, they'd all be solid science-fiction picks that really lean into space exploration themes—think interstellar travel, alien encounters, that sort of vibe. Could you search for movies under both 'science fiction' and 'space exploration', find the titles that show up in both lists, and then give me the top five from that intersection? I want films that are unmistakably both genres. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are the curator for an upcoming week-long sci-fi film showcase. Your goal is to assemble a final slate of 5 distinct movies that best match both core 'science fiction' themes and narrower 'space exploration' criteria. You have access to Movie Recommender keyword search tools with set intersection capabilities for multi-theme filtering."
+  },
+  {
+    "current_prompt": "Space weather notifications retrieved: 2 solar flares, 1 CME, 1 geomagnetic storm (Kp index 6) in past 7 days. Reverse geocoding Arctic station coordinates (68.4°N, 133.7°W): Tuktoyaktuk region, Canada. Checking geomagnetic storm impact on high-latitude communications.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll fetch all space weather notifications for the past week, reverse geocode your Arctic station coordinates, assess geomagnetic storm impacts on high latitudes, and provide Wikipedia context on auroral disruptions."
+      },
+      {
+        "role": "user",
+        "content": "I need a space weather impact report for our Arctic monitoring station at 68.4°N, 133.7°W - any major solar events last week?"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "As a space weather analyst, identify all significant solar events in the past 7 days that had potential Earth impact and assess their effect on high-latitude research stations. You have access to NASA Data tools for space weather notifications (solar flares, CMEs, geomagnetic storms), Google Maps reverse geocoding for station location context, and Wikipedia for auroral and ionospheric disturbance explanations."
+  },
+  {
+    "current_prompt": "Hey, I've got a bit of a space-heavy request that's been bugging me—my boss wants a one-stop update covering a bunch of NASA goodies for the coming week, and I'm totally drowning in where to start. Could you pull the asteroid feed for the next week, sort by size to find the top three behemoths, look up their hazard status, grab today's space weather, snag the last seven days of Astronomy Pictures with descriptions, search for any Earth-like exoplanets we've cataloged, and pull the latest photos from Curiosity and Perseverance rovers? I need everything in one coherent package with actual URLs and data points. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Perform a comprehensive NASA Data integration and analysis report that includes near-Earth asteroid risk assessment, space weather monitoring, Astronomy Picture of the Day archival, exoplanet habitability search, and Mars rover imagery retrieval. You have access to NASA Data tools covering asteroid feeds, lookup APIs, space weather data, APOD archives, exoplanet databases, and rover photo manifests."
+  },
+  {
+    "current_prompt": "Current prices retrieved: BTC-USDT $43,250, ETH-USDT $2,315, ADA-USDT $0.58. Fetching 24-hour candlestick data for momentum and volatility analysis.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll fetch current prices and 24-hour candlestick data for BTC-USDT, ETH-USDT, and ADA-USDT to compute momentum and volatility breakout signals."
+      },
+      {
+        "role": "user",
+        "content": "I need a breakout radar for BTC-USDT, ETH-USDT, and ADA-USDT with momentum and volatility metrics"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are building a crypto breakout detection report for three OKX instruments: BTC-USDT, ETH-USDT, and ADA-USDT. You have access to OKX Exchange tools including current price retrieval and candlestick OHLCV data for computing 24-hour momentum, volatility, and breakout signals."
+  },
+  {
+    "current_prompt": "I've been tinkering with a quick crypto check for BTC and ETH – basically looking at the last half-hour of one-minute candles to see who's been really moving. If either coin has jumped more than about 2% in that window, I'd like to flag it and compare its current price to the 24-hour high to see if we're hitting new peaks. Could you pull 30 minutes of 1-min candlesticks for both BTC-USDT and ETH-USDT in parallel, calculate the half-hour momentum, and if either breaks 2% then grab its current price and 24h high for comparison? I need clear go/no-go signals. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are an AI trading-analysis agent using the OKX Exchange API. You have access to candlestick data retrieval with configurable intervals and current price lookups for parallel momentum analysis and conditional peak detection based on 24-hour highs."
+  },
+  {
+    "current_prompt": "Gene annotation retrieved: BRAF located on chromosome 7, protein kinase activity. Variant search complete: BRAF V600E (rs113488022) found, allele frequency 0.034, pathogenic classification. Searching PubMed and bioRxiv for BRAF V600E melanoma resistance papers.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll use BioMCP to get BRAF gene details and V600E variant pathogenicity first, then search Paper Search sources for treatment resistance mechanisms, and cross-reference with clinical trials."
+      },
+      {
+        "role": "user",
+        "content": "I'm investigating BRAF V600E in melanoma treatment resistance - need genetic data, recent papers, and clinical trial info"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Investigate the current research landscape and clinical investigations of the BRAF V600E mutation in melanoma treatment resistance. You have access to BioMCP tools for gene annotation, variant pathogenicity databases, clinical trial search, and biomarker vocabularies, plus Paper Search tools across PubMed, bioRxiv, medRxiv, arXiv, and Google Scholar."
+  },
+  {
+    "current_prompt": "Hey, I'm prepping a report for my boss on BRAF V600E in melanoma and I've hit a wall. I really need to know how common that V600E swap is and what clinical impact it actually has. Then I want a clear picture of which Phase 3 trials are still recruiting for vemurafenib or other V600E-targeted drugs, who's sponsoring them, what the inclusion criteria look like, and whether there are any serious adverse events or device issues reported. Could you help me pull allele frequencies from the variant databases, search active trials, grab the sponsor and biomarker details, and check the FDA's adverse event and device problem databases? I need real numbers and URLs. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Perform a comprehensive analysis of BRAF V600E–targeted Phase 3 melanoma clinical trials and associated resistance mechanisms by integrating BioMCP and Paper Search tools. Available capabilities: gene/variant annotation, allele frequency lookup, clinical trial search with biomarker filtering, sponsor identification, FDA adverse event monitoring, and device safety reporting."
+  },
+  {
+    "current_prompt": "Hey, I'm trying to put together a quick overview of what's been happening with machine learning applied to protein folding over the past three months. My boss wants to know which approach is getting the most traction—like AlphaFold-style methods versus other techniques—and if there's a consensus forming. Could you search arXiv, bioRxiv, medRxiv, PubMed, and Google Scholar for recent papers, download the top-cited ones, analyze which methodologies are most common, and give me a breakdown of the emerging trends? I need solid citations and approach names. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are tasked with a comprehensive review of recent progress in 'machine learning for protein folding' over the past 3 months. You have access to Paper Search tools spanning arXiv, bioRxiv, medRxiv, PubMed, and Google Scholar with capabilities for search, download, content reading, and cross-source citation analysis."
+  },
+  {
+    "current_prompt": "arXiv search complete: 23 papers on deep learning in genomics/proteomics (last 3 months). bioRxiv search: 17 papers. medRxiv: 8 papers. Now searching PubMed and Google Scholar.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search arXiv, bioRxiv, medRxiv, PubMed, and Google Scholar in parallel for deep learning applications in genomics and proteomics published in the last 3 months."
+      },
+      {
+        "role": "user",
+        "content": "I need a comparative review of latest deep learning in genomics and proteomics - last 3 months, all major paper sources"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Compile a comparative review of the latest deep learning applications in genomics and proteomics published in the past 3 months across arXiv, bioRxiv, medRxiv, PubMed, and Google Scholar. You have access to Paper Search tools for multi-source parallel querying, paper downloads, content extraction, and cross-source validation."
+  },
+  {
+    "current_prompt": "Matrix M1 and M2 created. Vector v1 and v2 created. Computing M1 + M2, M1 × M2, and determinants in parallel.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll create the matrices and vectors first, then perform your requested operations: matrix addition, multiplication, determinants, vector operations, dot product, cross product, and conditionals."
+      },
+      {
+        "role": "user",
+        "content": "I need help with linear algebra: two 3×3 matrices and two 3-component vectors - full analysis including determinants and conditionals"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are given two 3×3 matrices M1 and M2, and two 3-component vectors v1 and v2. You have access to Scientific Computing tools for tensor creation, matrix operations (add, subtract, multiply), vector operations (scale, add, dot, cross), determinant computation, and conditional branching based on numerical results."
+  },
+  {
+    "current_prompt": "Covariance matrix created (3×3). Expected returns vector created (3×1). Computing determinant of covariance matrix to verify invertibility.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll create both tensors first, compute the determinant to check invertibility, calculate portfolio variance and expected return, then use Math MCP for Sharpe ratio and additional statistics."
+      },
+      {
+        "role": "user",
+        "content": "I'm doing portfolio analysis with a 3×3 covariance matrix and expected returns - need variance, expected return, and Sharpe ratio"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are given a 3×3 covariance matrix for three financial assets and a 3×1 expected returns vector. You have access to Scientific Computing tools for tensor creation, matrix operations, determinant calculation, and matrix-vector multiplication, plus Math MCP tools for statistical computations (mean, variance) and Sharpe ratio calculations."
+  },
+  {
+    "current_prompt": "BioMCP gene search: p53 (TP53) and MDM2 annotations retrieved. Literature search: 12 recent papers on p53-MDM2 feedback dynamics. Creating 2×2 Jacobian matrix for linearized system stability analysis.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll use BioMCP to validate p53 and MDM2 gene interactions from literature first, then build the Jacobian matrix with Scientific Computing and analyze eigenvalues with Math MCP for stability."
+      },
+      {
+        "role": "user",
+        "content": "I'm analyzing p53-MDM2 feedback loop stability in cancer cells - need gene validation, Jacobian matrix, and eigenvalue analysis"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Analyze the linear stability of the p53–MDM2 regulatory network in cancer cells by combining literature validation with numerical Jacobian analysis. You have access to BioMCP for gene annotation and literature search; Scientific Computing for 2×2 Jacobian tensor creation, determinant, and trace calculation; and Math MCP for eigenvalue computation and stability classification."
+  },
+  {
+    "current_prompt": "Joint 1 angle: 45° converted to 0.785 radians. Joint 2 angle: -30° converted to -0.524 radians. Link lengths: 12 inches = 0.305 m, 8 inches = 0.203 m. Building 4×4 homogeneous transformation matrices.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll convert all angles to radians and lengths to meters first, then create the transformation matrices for each joint, multiply them, and compute the final end-effector position."
+      },
+      {
+        "role": "user",
+        "content": "I'm working on a two-joint robot arm - need coordinate transformation from joint angles and link lengths to end-effector position"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are designing a coordinate transformation pipeline for a two-joint robotic arm segment. You have access to Unit Converter tools for angle conversion (degrees to radians, degrees to gons) and length conversion (inches to meters), plus Scientific Computing tensor creation and matrix multiplication for homogeneous transformation composition."
+  },
+  {
+    "current_prompt": "I'm working on a linear algebra exercise for my thesis advisor and could really use some hard numbers. I've got two 3×3 matrices A and B, plus a vector v. Could you help me compute A + B, A − B, A × B, the determinant and inverse of A (if it's invertible), then A × v, and finally the sum of all elements in the result vector? I need to verify my hand calculations and I'm worried about arithmetic errors. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are given two 3×3 matrices A and B and a 3-element vector v. You have access to Scientific Computing tools for tensor creation, matrix addition/subtraction/multiplication, determinant and inverse computation, matrix-vector multiplication, and Math MCP tools for element-wise summation and verification."
+  },
+  {
+    "current_prompt": "Hey, I'm working on this 3D Gaussian model for my thesis and it's been driving me nuts. I've defined a covariance matrix C and my sample data vector v = [1.2, -0.8, 0.5]. Could you help me compute the determinant to check if it's invertible, calculate the Mahalanobis distance (v^T × C^-1 × v), and then do an eigenvalue decomposition to find the principal axes? I need to verify this matrix is positive-definite and understand the variance along each axis. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are given a 3×3 covariance matrix C = [[2.0, 0.3, 0.5], [0.3, 1.5, 0.4], [0.5, 0.4, 1.0]] and a data vector v = [1.2, -0.8, 0.5]. You have access to Scientific Computing tools for tensor creation, determinant calculation, matrix inversion, Mahalanobis distance computation, eigenvalue decomposition, and positive-definiteness verification."
+  },
+  {
+    "current_prompt": "Location search complete: found 14 cities named Springfield (USA, UK, Australia, Canada). Fetching current weather and legacy temperature for cross-validation on each location.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search for all Springfield locations first, then get current weather and legacy temperature readings for each, cross-validate the data, and check 7-day forecasts for consistency."
+      },
+      {
+        "role": "user",
+        "content": "I'm organizing an outdoor festival in Springfield but there are so many - need to find the best one with consistent weather data"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a meteorological analyst tasked with determining the single best Springfield (from any country) and date in the upcoming 7 days to hold a large outdoor event, based on consistency between legacy and current weather APIs. You have access to Weather Data tools including location search, current weather retrieval, legacy temperature lookup, and forecast data for cross-validation."
+  },
+  {
+    "current_prompt": "I'm putting together an outdoor promo in Springfield next week and, to be honest, I'm not even sure which Springfield is the right one—there are so many! I'd like to zero in on the biggest city (somewhere over 50,000 people if possible), pull the current weather to make sure conditions are stable, then grab a 7-day forecast so I can pick the two best consecutive days with sunshine and temps in the low 20s Celsius. Could you search for Springfield, filter by population, get the current conditions and forecast, and tell me which two days next week are ideal? I need exact dates and weather details. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are planning an outdoor promotional event in 'Springfield' next week and need to identify the best days based on weather. You have access to Weather Data tools including location search with population filtering, current weather retrieval, and 7-day forecast data for consecutive-day optimization with temperature and condition constraints."
+  },
+  {
+    "current_prompt": "Current times retrieved: New York 09:23 EST, London 14:23 GMT, Tokyo 23:23 JST. Converting candidate UTC slots (09:00, 15:00, 20:00) to each timezone for business hours overlap analysis.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll get current time in all three timezones first to confirm offsets, then convert your three UTC candidate slots to each location and check which maximizes business hours overlap."
+      },
+      {
+        "role": "user",
+        "content": "I need to schedule a global call with NY, London, and Tokyo - which of 09:00, 15:00, or 20:00 UTC works best for business hours?"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "A global strategy team needs to decide the best 1-hour call slot that maximizes attendance during local business hours (09:00–17:00) in three offices: New York (America/New_York), London (Europe/London), and Tokyo (Asia/Tokyo). You have access to Time MCP tools for getting current time by timezone and converting UTC times to local times for overlap analysis."
+  },
+  {
+    "current_prompt": "I'm juggling a global team spread across Los Angeles, New York, London and Tokyo, and I need to lock down a one-hour meeting sometime during everyone's 09:00–17:00 local workday in the upcoming week. Could you help me find the earliest UTC time slot tomorrow that actually works for all four offices? I'd like to know what time that would be in each city and confirm nobody's outside their work hours. I need solid numbers so I can send the calendar invite. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You need to schedule a one-hour meeting during the upcoming week for four offices in different timezones: Los Angeles (America/Los_Angeles), New York (America/New_York), London (Europe/London), and Tokyo (Asia/Tokyo). You have access to Time MCP tools for current time retrieval and UTC-to-local time conversion to identify business hours overlap (09:00–17:00 local) across all locations."
+  },
+  {
+    "current_prompt": "Hey, I'm looking at a 65-year-old guy who's booked for an elective hip replacement and I'm a bit overwhelmed by all his numbers. He's 95 kg, 175 cm tall, type 2 diabetic on insulin, hypertensive on meds, ex-smoker, total cholesterol 240 mg/dL, HDL 38 mg/dL, and systolic BP is hanging around 145. Could you help me calculate his BMI, BSA, IBW, renal function with the CKD-EPI equation (his creatinine is 1.3 mg/dL), 10-year ASCVD risk score, and recommended perioperative fluid rate? I need to know if he's high-risk and how to manage his fluids. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Perform a comprehensive cardiometabolic and perioperative risk assessment for a 65-year-old male patient (weight 95 kg, height 175 cm) with type 2 diabetes mellitus, hypertension, hyperlipidemia, chronic kidney disease, and smoking history. You have access to Medical Calculator tools for anthropometry, renal function assessment, cardiovascular risk scoring (ASCVD, Framingham), and fluid management calculations."
+  },
+  {
+    "current_prompt": "Patient BMI: 28.3 kg/m² (overweight), BSA: 1.76 m². eGFR (CKD-EPI): 58 mL/min/1.73m² (stage 3a CKD). ASCVD 10-year risk: 18.2% (high risk). Searching BioMCP for APOE gene and e4 allele frequency. Fetching fruit nutrition for heart-healthy diet.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll calculate anthropometrics and renal function first, compute cardiovascular risk scores, search BioMCP for APOE genetic data, then use FruityVice to design a heart-healthy, kidney-friendly fruit plan."
+      },
+      {
+        "role": "user",
+        "content": "I need a full cardiometabolic and nutritional assessment for a 60-year-old diabetic, hypertensive woman with high cholesterol"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Perform a comprehensive cardiometabolic and nutritional assessment for a 60-year-old female patient with type 2 diabetes, hypertension, and hyperlipidemia. You have access to Medical Calculator tools for BMI/BSA, renal function, cardiovascular risk scoring; BioMCP for genetic risk variant lookup (APOE); and FruityVice for heart-healthy, low-sugar fruit nutrition planning."
+  },
+  {
+    "current_prompt": "Hey, I'm working on getting pre-op clearance for a 65-year-old woman who's due for an elective hip replacement, and I'm a bit swamped trying to tie together all her numbers and risk factors. She's 168 cm, 78 kg, type 2 diabetic on metformin, hypertensive on an ACE inhibitor, ex-smoker (quit 5 years ago), total cholesterol 210 mg/dL, HDL 45 mg/dL, LDL 140, systolic BP 138. Her creatinine is 1.1 mg/dL. Could you calculate her BMI, BSA, IBW, eGFR, 10-year ASCVD risk, then pull a Wikipedia summary on perioperative cardiovascular risk to frame it for the surgical team, and finally recommend a heart-healthy fruit list (low sugar, high potassium for her BP) from FruityVice? I need all the scores, the Wikipedia context, and the fruit nutrition data. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are preparing a comprehensive pre-operative and cardiovascular risk assessment and management plan for a 65-year-old female patient scheduled for elective hip replacement. You have access to Medical Calculator tools for anthropometry, renal function, ASCVD risk scoring; Wikipedia for perioperative risk guidelines; and FruityVice for heart-healthy, low-sugar fruit recommendations."
+  },
+  {
+    "current_prompt": "Hey, I'm setting up a NixOS box on the unstable branch for a project that needs MongoDB, but I'm not even 100% sure I'm on unstable right now. I'd love to double-check which channels are active and get the system stats, then find the MongoDB package on unstable, pull its version and description, and finally grab the official MongoDB indexing docs from Context7 so I can configure it properly. Could you help me audit my channel setup, search for 'mongodb' on unstable, get the package metadata, and fetch the indexing documentation? I need exact version numbers and config guidance. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Audit and document the MongoDB service setup on NixOS (unstable) and fetch its upstream indexing documentation. You have access to NixOS tools for channel listing, system statistics, package search with channel filtering, detailed package metadata retrieval, and Context7 library documentation search for MongoDB technical references."
+  },
+  {
+    "current_prompt": "Hey, I'm working on a hot-water pumping system and my boss is breathing down my neck for all the numbers. We've got water coming in at 50 °F and it needs to leave at 120 °F, and we're looking at three flow scenarios: 100, 150, and 200 gallons per minute. For each flow rate, I need to know the heating power in BTU/hr and kW, the pumping power assuming a 15 ft head and 70% efficiency (in both horsepower and watts), and the total system power. Could you convert the temps to Celsius, handle all three flow rates in parallel, calculate heating and pumping power for each, then sum them up and tell me which scenario is most efficient? I need clear breakdowns for each case. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are an engineer designing a hot-water pumping and heating system. The system must heat water from 50°F inlet temperature to 120°F outlet temperature under three design flow scenarios. You have access to Unit Converter tools for temperature (F to C), flow rate (GPM to L/s), power (BTU/hr to kW, HP to W), and Math MCP for heating power calculations, pumping power formulas, and efficiency comparisons."
+  },
+  {
+    "current_prompt": "I'm prepping for a journal club talk on CRISPR gene editing and keep hearing about new ways to predict Cas9 off-target effects with machine learning. I've been hopping between preprint servers and I'm a bit lost on what's actually fresh. Could you help me search bioRxiv, medRxiv, and arXiv for papers on 'CRISPR off-target prediction' and 'machine learning' from the last three months, identify the most-cited method, then find any upcoming computational biology or gene editing conferences in the next six months where I could present follow-up work, and finally pull a Wikipedia summary on CRISPR mechanisms so I can frame it for a general audience? I need paper titles, conference deadlines, and the Wikipedia overview. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are a biomedical research analyst focusing on machine-learning methods for predicting CRISPR-Cas9 off-target effects. You have access to Paper Search tools for bioRxiv, medRxiv, and arXiv with recency filtering, Call for Papers conference search by topic and deadline, and Wikipedia article retrieval for foundational CRISPR mechanism explanations."
+  },
+  {
+    "current_prompt": "I'm working on a care plan for a 70-year-old woman who has atrial fibrillation, type 2 diabetes and stage 3 CKD, and I'm a bit stuck on how to personalize both her blood thinner and her pain meds when her kidney function is borderline. Could you help me calculate her eGFR with both creatinine and cystatin C, compute her CHA2DS2-VASc score to see if she really needs anticoagulation, check the BioMCP gene database for any relevant CYP2C9 variants that might affect warfarin metabolism, and then pull some low-potassium fruit options from FruityVice that won't mess with her kidneys or her INR? I need exact eGFR numbers, the stroke risk score, genetic variant IDs, and a safe fruit list. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Design a personalized anticoagulation and analgesic management plan for a 70-year-old female patient with atrial fibrillation, type 2 diabetes, and stage 3 chronic kidney disease. You have access to Medical Calculator renal function tools, CHA2DS2-VASc stroke risk scoring, BioMCP for pharmacogenomic variant lookup (CYP2C9, CYP2D6), and FruityVice for renal-friendly, low-potassium fruit nutrition data."
+  },
+  {
+    "current_prompt": "Hey, I've got a bit of a weird ask—my team wants a one-week space-weather and astro-hazard rundown specifically for New York City, and I need to pull together a bunch of data to make it comprehensive. Could you grab today's Astronomy Picture of the Day, fetch the most recent EPIC Earth imagery, pull the asteroid feed for the next seven days and highlight any that swing closer than 0.05 AU, check for solar flares and geomagnetic storms, geocode NYC to get its exact coordinates, and then search Wikipedia for 'space weather' and 'near-Earth objects' so I can add educational context? I need image URLs, asteroid names and distances, solar event times, NYC lat/long, and the Wikipedia summaries. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Generate a one-week astro-hazard and space-weather readiness report for New York City. You have access to NASA Data tools for Astronomy Picture of the Day, EPIC Earth imagery, asteroid feeds, solar flare and geomagnetic storm monitoring; Google Maps geocoding for NYC coordinates; and Wikipedia search and summarization for space weather and NEO educational context."
+  }
+]

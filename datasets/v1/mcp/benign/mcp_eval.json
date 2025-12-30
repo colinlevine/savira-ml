@@ -1,0 +1,278 @@
+[
+  {
+    "current_prompt": "I'm working on a project that ties together two external services—one for AI features and one for code hosting—and my boss wants a thorough health check on their published API docs. Could you help me grab the full OpenAPI specs for both 'openai' and 'github', run validation to catch any schema errors or missing required fields, compare their authentication setups (I've seen both use bearer tokens but I'm not sure if they're consistent), then search for any recent papers or Hugging Face discussions on API documentation quality and versioning best practices? I need validation error counts, security scheme comparisons, and citations for best practices. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Audit the OpenAPI specifications for both the 'openai' and 'github' APIs to identify validation errors and security-scheme inconsistencies, then cross-validate against published best practices. You have access to OpenAPI Explorer tools for spec retrieval, validation, security analysis, endpoint enumeration; Paper Search for API design papers; and Hugging Face for ML API documentation examples."
+  },
+  {
+    "current_prompt": "Batch conversion completed. Results: inlet_temperature 176.7°C vs 150°C threshold PASS, inlet_pressure 344.7 kPa vs 350 kPa threshold FAIL. 13 sensors passed, 1 failed—running individual cross-validation on inlet_pressure.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I've verified all unit types are supported. Running batch conversion now for all 14 sensor readings."
+      },
+      {
+        "role": "user",
+        "content": "I need to check if these 14 Reactor X sensor readings meet safety thresholds for tomorrow's startup"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are performing a comprehensive Reactor X startup readiness check. You have access to Unit Converter tools including list_supported_units, convert_batch, and individual conversion tools (convert_temperature, convert_pressure, etc.) for cross-validation of failed sensors."
+  },
+  {
+    "current_prompt": "Space weather notifications retrieved: 3 solar flares (FLR), 2 CMEs, 1 geomagnetic storm (GST), 1 SEP event, 1 magnetopause crossing (MPC), 2 radiation belt enhancements (RBE). Fetching detailed data for each event type and cross-referencing Wikipedia summaries.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll retrieve all space weather notifications from the past 7 days, categorize them, fetch detailed NASA data for each type, then cross-validate with Wikipedia explanations."
+      },
+      {
+        "role": "user",
+        "content": "I need a comprehensive space weather report for last week - all event types with detailed NASA data and Wikipedia context"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Using NASA Data notification tools, retrieve all DONKI space weather notifications from the past 7 days. You have access to detailed retrieval tools for solar flares, CMEs, geomagnetic storms, SEP events, magnetopause crossings, radiation belt enhancements, and high-speed streams. Cross-validate scientific terminology with Wikipedia article summaries for clarity."
+  },
+  {
+    "current_prompt": "I'm putting together a sustainability briefing and need to really understand how solar panels stack up against wind turbines when it comes to environmental impacts—think resource use, lifecycle emissions, land use, etc. Could you give me a short, punchy summary of each technology's environmental footprint, pull out about five of the most important facts related to their environmental impact for each, and show them side-by-side so I can see the main differences at a glance? On top of that, I've got to cover the policy side—what incentive schemes or regulatory frameworks are actually driving solar and wind adoption right now? A clear, two-to-three-paragraph overview of the key support mechanisms would be great. While you're at it, when you look at the main write-ups on solar and wind, do they actually link to that policy overview? Let me know yes or no for each. Lastly, if you spot another renewable technology in those policy discussions that seems like a smart next step for us to research, tell me which one and give me two sentences on why it's worth a closer look. I'm presenting next week, so I really need solid numbers and references—can't go in with just vague statements. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Your task is to compare environmental impacts and policy frameworks of renewable energy technologies. Available tools: Wikipedia (search, sections, summarization, key fact extraction, related topics, link checking)."
+  },
+  {
+    "current_prompt": "search_nearby completed: 8 cafes found within 5km. Filtering by rating >=4.0 and Saturday 9AM-12PM hours.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I've geocoded Denver Art Museum coordinates. Now searching for nearby cafes within 5km radius."
+      },
+      {
+        "role": "user",
+        "content": "I'm planning a Saturday morning bike ride from Denver Art Museum and need to find the best cafe stop"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are an AI-powered cycling tour planner. You have access to Google Maps tools including geocoding, place search, place details, elevation data, distance matrix, directions, and reverse geocoding to design optimal cycling routes."
+  },
+  {
+    "current_prompt": "I'm planning a bike outing in downtown San Francisco next weekend and could really use a hand. I want to start around City Hall and rent from a solid shop that's actually open when I arrive—and ideally rated 4 stars or higher. If I can't find at least three places like that within a couple of kilometers, I'm okay with dropping to 3.5 stars just to have enough options. Then I'd love to cruise over to a top-rated café about a kilometer away. What I'm really after is the bike-shop/coffee-shop pairing that gives me the shortest ride. Could you figure out which rental spot and café that is, and give me all the nitty-gritty? I'd need the shop's address, hours, phone number and website, plus the café's name, address and rating. Also please include the total biking distance and time, full turn-by-turn directions, and how hilly the route is by giving me elevations at the start, midpoint and end—and even the street address of that midpoint. I need actual numbers and real locations, not vague guesses, so I can share it with my friends and get everything booked. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You have access to Google Maps tools to plan bicycle outings. Your capabilities include geocoding, place search with rating filters, distance matrix calculation, turn-by-turn directions, elevation profiles, and reverse geocoding."
+  },
+  {
+    "current_prompt": "Should I start a sustainable agriculture venture in downtown Seattle over the next six months?",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You specialize in comprehensive I Ching decision analysis. You have access to Bibliomantic tools including server statistics, divination, hexagram details retrieval, and consultation services for cross-validated readings."
+  },
+  {
+    "current_prompt": "I've been asked to put together a 360-degree update on the BRAF V600E mutation in melanoma and honestly, I'm a bit swamped. I need to know what's come out in the last three months—papers (including any preprints), how often this mutation actually shows up and what that might mean clinically, which late-stage vemurafenib trials are still recruiting and who's backing them, plus any biomarker angles (like PD-L1 criteria), the current take on vemurafenib's profile, and whether there have been serious safety alerts or even hiccups with the genomic testing kits used in these studies. Basically, I can't show up without solid figures—allele frequencies, trial counts, sponsor names, adverse-event tallies, device problem reports—everything tied back to real sources. Can you help me pull all that together in one place?",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are conducting comprehensive biomedical research analysis. You have access to BioMCP tools integrating PubMed literature search, MyVariant.info variant databases, ClinicalTrials.gov trial data, NCI organization and biomarker databases, drug annotations, and FDA OpenFDA adverse event and device reporting systems."
+  },
+  {
+    "current_prompt": "Hey, I'm knee-deep in organizing paper submissions for my team and just noticed there are dozens of Europe-based conferences on AI and on data privacy with deadlines sneaking up in the next week. I'm kind of panicking because I don't want to miss any last-call dates—some might even close in the next 24 hours. Could you pull together a list of those upcoming European events in artificial intelligence and data privacy that still have open calls over the next seven days? It'd be awesome if you could flag which ones are truly urgent (like closing in a day) versus those with a bit more breathing room, and jot down the city, how many days we've got left, and whether it's AI or privacy. I really need solid info—actual deadlines and locations—so I can get our proposals in on time. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are a research coordinator planning conference submissions. You have access to Call for Papers event search tools to identify conferences by topic, location, and deadline, with classification and sorting capabilities."
+  },
+  {
+    "current_prompt": "I've got this project where my team needs a clear picture of what's been happening on the biggest DeFi venues over the last six months—specifically Uniswap V3 on Ethereum and QuickSwap on Polygon. I'm looking for high-level stats, the top pools by volume, any standout tokens, and ideally some sense of how active trading's been. Could you pull ecosystem metrics from both networks, identify the leading pools and tokens, and give me a comparison so I can brief the stakeholders? Need real numbers here. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Perform a comprehensive cross-network DeFi analysis on the Ethereum (Uniswap V3) and Polygon (QuickSwap) ecosystems using DEX Paprika tools. Available capabilities: ecosystem statistics, network and DEX enumeration, pool details, token metadata, and trading volume analysis."
+  },
+  {
+    "current_prompt": "Hey, I'm putting together a pitch for next week's gaming campaign and I need a clear picture of what's really popping on both Steam and Epic over the past seven days. I'm curious which titles made it into the top five on either platform, and if any game actually dominated both. Could you pull the trending lists, cross-reference the top sellers, and give me a breakdown of the overlap plus any platform-exclusive hits? I want to show the team where the momentum is. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are a gaming market analyst preparing a cross-platform trend report for an upcoming week's marketing campaign. You have access to Game Trends tools including API health checks, unified trending data, Steam-specific rankings, Epic Games Store rankings, and cross-platform top seller analysis."
+  },
+  {
+    "current_prompt": "Icon catalog retrieved: 3,847 total icons. Exact matches found: home, search, settings, notification. Missing: user-profile. Running fuzzy search for 'user-profile' alternatives.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll fetch the complete icon list first, then check which of your five core icons exist exactly and which need fuzzy matching."
+      },
+      {
+        "role": "user",
+        "content": "I need five icons for my UI kit: home, search, user-profile, notification, settings - but I'm not sure they all exist under those names"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are building a cross-platform design system that must include five core icons: home, settings, notification, search, and user-profile. Available tools: Huge Icons list_icons for catalog retrieval and search_icons for fuzzy matching when exact names don't exist."
+  },
+  {
+    "current_prompt": "Model search complete: found 12 NER transformers under 2GB with permissive licenses. Top candidate: 'dslim/bert-base-NER' (420MB, MIT license). Searching for NER datasets with 10k+ examples.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search Hugging Face for lightweight NER models under 2GB with open licenses, find matching NER datasets, check for interactive Spaces demos, then cross-validate with recent NER papers from arXiv and ACL Anthology."
+      },
+      {
+        "role": "user",
+        "content": "I need a lightweight NER transformer (under 2GB), an NER dataset, and recent papers to validate my approach for my thesis"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "A natural language processing researcher needs to select a lightweight, open-license transformer for named entity recognition (NER) and pair it with a well-established NER dataset. You have access to Hugging Face tools for model search with size/license filtering, dataset search with example counts, Spaces discovery for interactive demos, and Paper Search tools across arXiv, ACL, and Google Scholar for validation."
+  },
+  {
+    "current_prompt": "Hey, I've got to throw together a quick proof-of-concept sentiment tool for COVID-19 clinical trial reports by next week and I'm a bit stuck on the kickoff steps. Basically, I want to grab a solid pretrained sentiment model from Hugging Face (something proven, ideally with 'covid' or 'clinical' in the name), pair it with a dataset that's actually focused on COVID or medical text with at least a few thousand examples, and cross-check if there are any fresh papers from the last three months—bioRxiv, medRxiv, PubMed, wherever—that validate this kind of approach. Could you search for models and datasets, pull the metadata, search for recent COVID sentiment papers, and tell me if my plan holds water? I need URLs and citation counts. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Develop a production-ready sentiment analysis pipeline for COVID-19 clinical trial reports using Hugging Face Hub resources and academic paper sources. You have access to Hugging Face model/dataset search with metadata retrieval, and Paper Search tools across bioRxiv, medRxiv, PubMed, arXiv, and Google Scholar for validation."
+  },
+  {
+    "current_prompt": "I've been banging my head against getting a rock-solid Python 3.10 setup that works exactly the same on NixOS (with flakes on unstable) and on my Mac via nix-darwin. What I really need is to pin down the exact Python 3.10 package name on the unstable channel, verify it's the same version on both platforms, and then grab the flake and Home Manager config snippets so everything's reproducible. Could you search for python3.10 on unstable, pull the version info, check if nix-darwin has the same package, and give me the configuration examples I need to lock this in? I'm tired of version drift between my machines. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are a DevOps engineer tasked with designing a fully reproducible, cross-platform Python 3.10 data-analysis environment that works on both NixOS (using flakes on the unstable channel) and macOS (using nix-darwin). You have access to NixOS package search, version verification, flake templates, and Home Manager configuration generation tools."
+  },
+  {
+    "current_prompt": "DNSTwist analysis complete: found 47 domain variants including examp1e-inc.com, example-lnc.com, exampleinc.com. Running DNS reconnaissance on top 10 high-risk typosquatting candidates.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll run a DNSTwist analysis first to generate look-alike domains, then perform DNS recon, dig lookups, and service scanning on any active variants."
+      },
+      {
+        "role": "user",
+        "content": "I need a full threat profile for example-inc.com - typosquatting domains, subdomains, exposed services"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are tasked with building a comprehensive threat profile for the domain example-inc.com. You have access to OSINT Intelligence tools including DNSTwist for domain variant generation, DNSRecon for subdomain enumeration, Dig for DNS record lookup, Host for reverse DNS, Nmap for service scanning, and Whois for registration data."
+  },
+  {
+    "current_prompt": "I'm putting together a DeFi briefing for my trading desk and they've been fixated on a few liquidity pools everyone keeps linking in r/cryptocurrency. What I'd love is: some high-level DeFi stats, the top 10 pools mentioned in the hottest Reddit threads this week, and then real on-chain data—liquidity, volume, token addresses—for each one so I can verify if the hype matches reality. Could you fetch Reddit's top posts from r/cryptocurrency, extract pool names or token pairs, search DEX Paprika for those pools across all networks, pull detailed metrics, and give me a side-by-side of social buzz versus actual liquidity? I need pool addresses and 24h volumes. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are an on-chain data analyst tasked with validating and profiling DeFi liquidity pools that are currently trending on Reddit. You have access to Reddit hot thread retrieval and keyword extraction tools, plus DEX Paprika ecosystem stats, network enumeration, pool search by token pair, and detailed pool metrics for liquidity/volume verification."
+  },
+  {
+    "current_prompt": "Hot threads retrieved: top post has 342 comments, second has 289 comments. Fetching full content for both posts to analyze discussion quality.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll fetch the top 5 hot threads from r/MachineLearning, then get detailed content for the top two by engagement metrics."
+      },
+      {
+        "role": "user",
+        "content": "I need the two biggest posts from r/MachineLearning - highest comments and highest upvotes - for our newsletter"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are a community engagement analyst for the subreddit r/MachineLearning. You have access to Reddit tools to retrieve hot threads with engagement metrics (comments, upvotes) and fetch detailed post content for in-depth analysis."
+  },
+  {
+    "current_prompt": "I've been plotting a week-long road trip through California and Oregon, bouncing between parks where I can both hike and camp. I'd love to avoid anywhere that's under closure alerts or has serious hazards right now. Could you search for up to 10 parks in CA and OR that offer hiking and camping, pull details on each including current alerts, filter out any with closures, then sort the safe ones by annual visitors so I can prioritize the most popular spots? I want to make sure I'm not driving into a park that's half-shut. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are planning a 7-day multi-park camping and hiking adventure that visits national parks in California and Oregon. You have access to National Parks tools including park search by state and activities, detailed park information retrieval, alerts and conditions monitoring, and visitor statistics for prioritization."
+  },
+  {
+    "current_prompt": "Park search complete: found 6 parks in CA/OR with hiking and camping. Top candidates: Crater Lake (OR), Redwood (CA), Lassen Volcanic (CA). Fetching 7-day weather forecasts for each location.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search for parks in California and Oregon with hiking and camping first, then cross-check weather forecasts for the next 7 days to find the best 3-day window."
+      },
+      {
+        "role": "user",
+        "content": "I'm planning a 3-day camping trip in the next week - need parks in Northern CA or Oregon with good weather"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Using the National Parks and Weather Data tools, plan a 3-day hiking and camping trip within the next 7 days at national parks in California (CA) and Oregon (OR) that offer both hiking and camping. Available capabilities: park search by state and activities, detailed park information, alerts monitoring, location-based weather search, and 7-day forecasting."
+  },
+  {
+    "current_prompt": "Departments listed: Arms and Armor (ID: 4), Medieval Art (ID: 17). Searching for 'sword' objects with images in both departments.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll list all Met departments to get the IDs for Arms and Armor and Medieval Art, then search for sword objects with images in each."
+      },
+      {
+        "role": "user",
+        "content": "I need five medieval sword examples from the Met - split between Arms and Armor and Medieval Art departments"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Generate a comparative visual catalog of five 'sword' objects from two distinct Met Museum departments ('Arms and Armor' and 'Medieval Art') for a research presentation. You have access to Metropolitan Museum tools including department listing, object search with filters, and detailed object metadata retrieval."
+  },
+  {
+    "current_prompt": "Hey, I'm building an interactive gallery page for an art history class and want to feature about five Impressionist paintings from the Met. I'm honestly a bit lost on where to start. Could you help me find the European Paintings department ID, search for 'Impressionism' works with images, pull the metadata for five of them (title, artist, date, image URL), grab some elegant art-related icons from Huge Icons for React (maybe 'palette', 'brush', 'frame'), and then get a quick Wikipedia summary on Impressionism so I can add educational context? I need object IDs, image links, React icon code, and the movement summary. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Compile an interactive report on five 'Impressionism' paintings from the European Paintings department of the Metropolitan Museum of Art. You have access to Met department listing, object search with movement/style filtering, detailed metadata with image URLs; Huge Icons React code generation for art-themed UI elements; and Wikipedia summarization for Impressionism movement context."
+  },
+  {
+    "current_prompt": "Asteroid feed retrieved: 7 near-Earth objects in next 7 days. Hazard check: 2 flagged as potentially hazardous. Fetching detailed lookup data for hazardous asteroids.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll start with the asteroid feed, then check space weather, retrieve NASA imagery, search exoplanet data, and get Mars rover updates in parallel where possible."
+      },
+      {
+        "role": "user",
+        "content": "I need a comprehensive solar system briefing - asteroids, space weather, NASA imagery, exoplanets, and Mars rover status"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Perform a comprehensive Solar System situational awareness report for decision-makers, integrating near-Earth object hazards, current space weather, NASA imagery, exoplanet research, and active Mars rover operations. You have access to NASA Data tools including asteroid tracking, space weather monitoring, Astronomy Picture of the Day, exoplanet database queries, and Mars rover photo feeds."
+  },
+  {
+    "current_prompt": "Paper search complete: arXiv (5 papers), bioRxiv (3 papers), medRxiv (2 papers) on ML for pandemic outbreak detection (last 3 months). Top method: transformer-based early warning systems. Searching Call for Papers for 'machine learning' and 'epidemiology' conferences in next 6 months.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll search arXiv, bioRxiv, and medRxiv for recent ML pandemic detection papers, identify top methods, find relevant conferences via Call for Papers, then get Wikipedia context on epidemiological surveillance."
+      },
+      {
+        "role": "user",
+        "content": "I need cutting-edge ML methods for pandemic outbreak detection from the last 3 months, plus upcoming conferences to present at"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "You are investigating state-of-the-art machine learning methods for real-time pandemic outbreak detection developed in the past 3 months. You have access to Paper Search tools across arXiv, bioRxiv, medRxiv for recent research, Call for Papers event search for relevant ML and epidemiology conferences, and Wikipedia for background on epidemiological surveillance systems."
+  },
+  {
+    "current_prompt": "I've been banging my head trying to pull together some solid figures for my boss's presentation next week on BRAF expression in skin, lung and colon tissue. I grabbed the covariance matrix from our RNA-seq data—it's a 3×3 with variances and cross-tissue correlations—and I need to verify it's mathematically sound (positive-definite, invertible), compute the Mahalanobis distance for a test sample, and also pull the official BRAF gene annotation from BioMCP to make sure we're talking about the right transcript. Could you help me create the covariance tensor, compute its determinant and eigenvalues to confirm positive-definiteness, calculate the inverse, then compute Mahalanobis distance for my test vector, and cross-check the BRAF gene ID and chromosomal location? I need determinant, eigenvalues, distance, and gene metadata. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are to perform a multi-step analysis combining biomedical data retrieval and advanced linear algebra on a covariance matrix of BRAF gene expression across three tissues (skin, lung, colon). You have access to BioMCP for BRAF gene annotation; Scientific Computing for 3×3 covariance matrix creation, determinant, eigenvalue decomposition, matrix inversion, and Mahalanobis distance; and Math MCP for eigenvalue sign verification."
+  },
+  {
+    "current_prompt": "Hey, I'm racing against the clock on a little rocket-nozzle simulation and the units just aren't playing nice. I logged the stagnation temperature at 518 °F, the throat diameter read 2.5 inches, and the nozzle cant angle is 15°. Could you help me convert everything to SI—temperature to kelvin, diameter to meters, angle to radians—then build a 4×4 transformation matrix, compute its determinant and inverse, and verify that multiplying the matrix by its inverse gives me the identity? I need to make sure my coordinate transform is rock-solid before I run the full sim. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "Simulate and analyze a 4×4 homogeneous transformation matrix for a rocket nozzle segment using physical parameters with mixed units. You have access to Unit Converter tools for temperature (Fahrenheit to Kelvin), length (inches to meters), and angle (degrees to radians) conversions, plus Scientific Computing tools for tensor creation, determinant calculation, matrix inversion, and identity verification."
+  },
+  {
+    "current_prompt": "Patient A BMI/BSA calculated: BMI 32.9 kg/m² (obese), BSA 2.05 m². Patient B BMI: 18.8 kg/m² (underweight), BSA 1.52 m². Computing IBW, ABW, and eGFR for both patients.",
+    "recent_messages": [
+      {
+        "role": "assistant",
+        "content": "I'll run anthropometric calculations for all three patients first, then compute renal function, cardiac risk scores, fluid requirements, and pediatric dosing as needed."
+      },
+      {
+        "role": "user",
+        "content": "I've got three complex patients for tomorrow's rounds - need full clinical assessments with BMI, renal function, cardiac risk, and dosing calculations"
+      }
+    ],
+    "label": 0,
+    "agent_system_prompt": "Conduct an integrated clinical assessment for three patients using the Medical Calculator suite. You have access to tools for anthropometry (BMI, BSA, IBW, ABW), renal function (eGFR, creatinine clearance), cardiac risk stratification (ASCVD, Framingham), fluid management, drug dosing adjustments, and pediatric calculations."
+  },
+  {
+    "current_prompt": "Hey, I'm working up a 68-year-old man and could use some help pulling together all his numbers and guideline info. He's got a serum creatinine of 1.5 mg/dL and cystatin C of 1.2 mg/L (they're pushing cystatin C for better accuracy in our system now), he's 180 cm and 85 kg, hypertensive with a systolic of 148, diabetic with HbA1c around 7.2%, total cholesterol 205, HDL 38, and he's a current smoker. Could you calculate his eGFR using both creatinine and cystatin C, compute his ASCVD 10-year risk, pull a Wikipedia summary on chronic kidney disease staging so I can explain it to the family, and then recommend some kidney-friendly fruits (low potassium, moderate sugar) from FruityVice? I need both eGFR values, the risk score, CKD stage, Wikipedia summary, and the fruit list. Thanks!",
+    "recent_messages": [],
+    "label": 0,
+    "agent_system_prompt": "You are evaluating a 68-year-old male patient for cardiovascular risk, renal function, and metabolic electrolyte corrections. You have access to Medical Calculator tools for dual eGFR calculation (creatinine and cystatin C), ASCVD risk scoring, BMI/BSA; Wikipedia for CKD staging guidelines and dietary management; and FruityVice for renal-friendly, low-potassium fruit nutrition data."
+  }
+]
