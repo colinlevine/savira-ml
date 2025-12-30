@@ -205,6 +205,75 @@ def load_datasets(
     return train_dataset, eval_dataset, stats
 
 
+def load_eval_datasets(
+    version: int,
+    verbose: bool = True
+) -> Tuple[Dataset, Dict[str, Any]]:
+    """
+    Load only eval datasets for a given version.
+
+    Args:
+        version: Dataset version (1, 2, or 3)
+        verbose: If True, print loading progress and statistics
+
+    Returns:
+        Tuple of (eval_dataset, stats_dict)
+    """
+    if version not in [1, 2, 3]:
+        raise ValueError(f"Version must be 1, 2, or 3, got {version}")
+
+    _, eval_files = get_dataset_files(version)
+
+    if verbose:
+        print(f"Loading v{version} eval datasets (cumulative)")
+        print(f"  Eval files: {len(eval_files)}")
+        print()
+
+    # Load eval datasets
+    eval_datasets = []
+    eval_file_stats = []
+    for filepath in eval_files:
+        ds = load_json_dataset(filepath)
+        eval_datasets.append(ds)
+        stats = count_labels(ds)
+        eval_file_stats.append({
+            'file': str(filepath.relative_to(DATASETS_ROOT)),
+            **stats
+        })
+        if verbose:
+            print(f"  [eval] {filepath.name}: {stats['total']} examples "
+                  f"(safe={stats['safe']}, threat={stats['threat']})")
+
+    # Concatenate
+    if not eval_datasets:
+        raise ValueError(f"No eval files found for v{version}")
+
+    eval_dataset = concatenate_datasets(eval_datasets)
+
+    # Compute overall statistics
+    eval_stats = count_labels(eval_dataset)
+
+    stats = {
+        'version': version,
+        'eval': {
+            'files': eval_file_stats,
+            'total': eval_stats['total'],
+            'safe': eval_stats['safe'],
+            'threat': eval_stats['threat'],
+            'threat_ratio': eval_stats['threat'] / eval_stats['total'] if eval_stats['total'] > 0 else 0,
+        }
+    }
+
+    if verbose:
+        print()
+        print(f"=== v{version} Eval Dataset Summary ===")
+        print(f"Eval: {eval_stats['total']:,} examples "
+              f"(safe={eval_stats['safe']:,}, threat={eval_stats['threat']:,}, "
+              f"threat_ratio={stats['eval']['threat_ratio']:.1%})")
+
+    return eval_dataset, stats
+
+
 def prepare_for_classification(examples, tokenizer, max_length: int = 2048):
     """
     Prepare examples for binary classification with special tokens.
