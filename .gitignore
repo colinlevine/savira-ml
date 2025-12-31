@@ -31,3 +31,6 @@ __pycache__/
 merge-lora/merged-model/
 merge-lora/outputs/
 outputs/
+
+# Wheel files
+wheels/
