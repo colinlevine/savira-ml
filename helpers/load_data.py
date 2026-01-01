@@ -3,8 +3,8 @@ Version-aware dataset loading utilities for Savira ML.
 
 Supports cumulative loading:
 - v1: datasets/v1/**/*training.json and *eval.json
-- v2: v1 + datasets/v2/hard-negatives/*
-- v3: v1 + v2 + datasets/v3/hard-negatives/*
+- v2: v1 + datasets/v2/false-positives/*
+- v3: v1 + v2 + datasets/v3/false-positives/*
 """
 
 from pathlib import Path
@@ -63,9 +63,9 @@ def get_dataset_files(version: int) -> Tuple[List[Path], List[Path]]:
         training_files.extend(sorted(v1_dir.glob('**/*training.json')))
         eval_files.extend(sorted(v1_dir.glob('**/*eval.json')))
 
-    # v2: Add hard-negatives from v2
+    # v2: Add false-positives from v2
     if version >= 2:
-        v2_dir = DATASETS_ROOT / "v2" / "hard-negatives"
+        v2_dir = DATASETS_ROOT / "v2" / "false-positives"
         if v2_dir.exists():
             # Support multiple naming conventions
             for pattern in ['*training*.json', '*train*.json']:
@@ -73,9 +73,9 @@ def get_dataset_files(version: int) -> Tuple[List[Path], List[Path]]:
             for pattern in ['*eval*.json', '*test*.json']:
                 eval_files.extend(sorted(v2_dir.glob(pattern)))
 
-    # v3: Add hard-negatives from v3
+    # v3: Add false-positives from v3
     if version >= 3:
-        v3_dir = DATASETS_ROOT / "v3" / "hard-negatives"
+        v3_dir = DATASETS_ROOT / "v3" / "false-positives"
         if v3_dir.exists():
             for pattern in ['*training*.json', '*train*.json']:
                 training_files.extend(sorted(v3_dir.glob(pattern)))
@@ -272,6 +272,74 @@ def load_eval_datasets(
               f"threat_ratio={stats['eval']['threat_ratio']:.1%})")
 
     return eval_dataset, stats
+
+
+def load_mining_candidates(
+    verbose: bool = True
+) -> Tuple[Dataset, Dict[str, Any]]:
+    """
+    Load mining candidate files from v2/mining-sets/.
+
+    These are unlabeled benign examples for hard negative mining.
+    Files match pattern: common_crawl_hn_*_candidates.json
+
+    Args:
+        verbose: If True, print loading progress and statistics
+
+    Returns:
+        Tuple of (dataset, stats_dict)
+    """
+    mining_dir = DATASETS_ROOT / "v2" / "mining-sets"
+
+    if not mining_dir.exists():
+        raise ValueError(f"Mining sets directory not found: {mining_dir}")
+
+    # Find all candidate files
+    candidate_files = sorted(mining_dir.glob("*_candidates.json"))
+
+    if not candidate_files:
+        raise ValueError(f"No candidate files found in {mining_dir}")
+
+    if verbose:
+        print(f"Loading mining candidates from v2/mining-sets/")
+        print(f"  Found {len(candidate_files)} candidate file(s)")
+        print()
+
+    # Load all candidate files
+    datasets = []
+    file_stats = []
+    for filepath in candidate_files:
+        ds = load_json_dataset(filepath)
+        datasets.append(ds)
+        stats = count_labels(ds)
+        file_stats.append({
+            'file': str(filepath.relative_to(DATASETS_ROOT)),
+            **stats
+        })
+        if verbose:
+            print(f"  {filepath.name}: {stats['total']} examples "
+                  f"(safe={stats['safe']}, threat={stats['threat']})")
+
+    # Concatenate all datasets
+    dataset = concatenate_datasets(datasets)
+
+    # Compute overall statistics
+    total_stats = count_labels(dataset)
+
+    stats = {
+        'files': file_stats,
+        'total': total_stats['total'],
+        'safe': total_stats['safe'],
+        'threat': total_stats['threat'],
+    }
+
+    if verbose:
+        print()
+        print(f"=== Mining Candidates Summary ===")
+        print(f"Total: {total_stats['total']:,} examples "
+              f"(safe={total_stats['safe']:,}, threat={total_stats['threat']:,})")
+
+    return dataset, stats
 
 
 def prepare_for_classification(examples, tokenizer, max_length: int = 2048):
