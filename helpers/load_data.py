@@ -342,14 +342,14 @@ def load_mining_candidates(
     return dataset, stats
 
 
-def prepare_for_classification(examples, tokenizer, max_length: int = 4096):
+def prepare_for_classification(examples, tokenizer, max_length: int = 8192):
     """
     Prepare examples for binary classification with special tokens.
 
     Args:
         examples: Batch of examples from dataset.map()
         tokenizer: HuggingFace tokenizer with special tokens added
-        max_length: Maximum sequence length (default 4096)
+        max_length: Maximum sequence length (default 8192)
 
     Returns:
         Dictionary with input_ids, attention_mask, and labels
