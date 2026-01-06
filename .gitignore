@@ -16,6 +16,9 @@ models/*/merged_model/
 !thresholds/.gitkeep
 !manifests/.gitkeep
 
+# Ignore deployment data folders (model weights uploaded separately)
+deployment/**/data/
+
 # HuggingFace cache
 .cache/
 __pycache__/

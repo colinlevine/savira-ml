@@ -151,14 +151,15 @@ def merge_lora(
     base.resize_token_embeddings(len(tok))
     print("      Embeddings resized")
 
-    # 4) Load LoRA adapters
+    # 4) Load LoRA adapters (includes modules_to_save like embed_tokens)
     print("\n[4/7] Loading LoRA adapters from checkpoint...")
     model = PeftModel.from_pretrained(
         base, checkpoint_dir,
         device_map={"": device},
-        torch_dtype=torch.bfloat16
+        torch_dtype=torch.bfloat16,
+        is_trainable=False  # Load in inference mode to properly restore saved modules
     )
-    print("      LoRA adapters loaded")
+    print("      LoRA adapters loaded (including saved embeddings)")
 
     # 5) Merge LoRA into base weights
     print("\n[5/7] Merging LoRA adapters into base model...")
