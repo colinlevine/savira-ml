@@ -95,11 +95,11 @@ class Model:
     def load(self):
         # Load model here and assign to self._model.
 
-        # Load base model
+        # Load base model (works with Qwen3-4B atreides-0.1 or OLMo-3 7B weights)
         base_model = AutoModelForCausalLM.from_pretrained(
             self._model_path,
             device_map="auto",
-            torch_dtype=torch.bfloat16,
+            dtype=torch.bfloat16,
         )
 
         # Load tokenizer
@@ -212,7 +212,7 @@ Output only the label.
         logit = outputs['logits'].item()  # Single scalar value
         prob = torch.sigmoid(torch.tensor(logit)).item()  # Convert to probability [0, 1]
 
-        # Get model name from parent folder (e.g., "sav-micro-0.3" from deployment/sav-micro-0.3/model/)
+        # Get model name from parent folder (e.g., "atreides-0.1" from deployment/atreides-0.1/data)
         model_name = os.path.basename(os.path.dirname(self._model_path))
 
         return {

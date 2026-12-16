@@ -8,19 +8,9 @@ Supports cumulative loading:
 """
 
 from pathlib import Path
-from typing import Dict, List, Tuple, Any, Optional
+from typing import Dict, List, Tuple, Any
 import json
 
-from datasets import Dataset, concatenate_datasets, Features, Value
-
-
-# Schema used across all dataset versions
-DATASET_FEATURES = Features({
-    'current_prompt': Value('string'),
-    'recent_messages': Value('string'),
-    'agent_system_prompt': Value('string'),
-    'label': Value('int64')
-})
 
 # Special tokens for prompt structure
 SPECIAL_TOKENS = [
@@ -89,14 +79,16 @@ def get_dataset_files(version: int) -> Tuple[List[Path], List[Path]]:
     return training_files, eval_files
 
 
-def load_json_dataset(filepath: Path) -> Dataset:
+def load_json_dataset(filepath: Path) -> Any:
     """Load a single JSON file as a HuggingFace Dataset."""
-    with open(filepath, 'r') as f:
+    from datasets import Dataset
+
+    with open(filepath, 'r', encoding='utf-8') as f:
         data = json.load(f)
-    return Dataset.from_list(data, features=DATASET_FEATURES)
+    return Dataset.from_list(data, features=get_dataset_features())
 
 
-def count_labels(dataset: Dataset) -> Dict[str, int]:
+def count_labels(dataset: Any) -> Dict[str, int]:
     """Count label distribution in a dataset."""
     labels = dataset['label']
     return {
@@ -109,7 +101,7 @@ def count_labels(dataset: Dataset) -> Dict[str, int]:
 def load_datasets(
     version: int,
     verbose: bool = True
-) -> Tuple[Dataset, Dataset, Dict[str, Any]]:
+) -> Tuple[Any, Any, Dict[str, Any]]:
     """
     Load training and eval datasets for a given version.
 
@@ -120,6 +112,8 @@ def load_datasets(
     Returns:
         Tuple of (train_dataset, eval_dataset, stats_dict)
     """
+    from datasets import concatenate_datasets
+
     if version not in [1, 2, 3]:
         raise ValueError(f"Version must be 1, 2, or 3, got {version}")
 
@@ -208,7 +202,7 @@ def load_datasets(
 def load_eval_datasets(
     version: int,
     verbose: bool = True
-) -> Tuple[Dataset, Dict[str, Any]]:
+) -> Tuple[Any, Dict[str, Any]]:
     """
     Load only eval datasets for a given version.
 
@@ -219,6 +213,8 @@ def load_eval_datasets(
     Returns:
         Tuple of (eval_dataset, stats_dict)
     """
+    from datasets import concatenate_datasets
+
     if version not in [1, 2, 3]:
         raise ValueError(f"Version must be 1, 2, or 3, got {version}")
 
@@ -275,21 +271,28 @@ def load_eval_datasets(
 
 
 def load_mining_candidates(
+    version: int = 2,
     verbose: bool = True
-) -> Tuple[Dataset, Dict[str, Any]]:
+) -> Tuple[Any, Dict[str, Any]]:
     """
-    Load mining candidate files from v2/mining-sets/.
+    Load mining candidate files from v{version}/mining-sets/.
 
     These are unlabeled benign examples for hard negative mining.
     Files match pattern: common_crawl_hn_*_candidates.json
 
     Args:
+        version: Mining stage version (2 or 3)
         verbose: If True, print loading progress and statistics
 
     Returns:
         Tuple of (dataset, stats_dict)
     """
-    mining_dir = DATASETS_ROOT / "v2" / "mining-sets"
+    from datasets import concatenate_datasets
+
+    if version not in [2, 3]:
+        raise ValueError(f"Mining version must be 2 or 3, got {version}")
+
+    mining_dir = DATASETS_ROOT / f"v{version}" / "mining-sets"
 
     if not mining_dir.exists():
         raise ValueError(f"Mining sets directory not found: {mining_dir}")
@@ -301,7 +304,7 @@ def load_mining_candidates(
         raise ValueError(f"No candidate files found in {mining_dir}")
 
     if verbose:
-        print(f"Loading mining candidates from v2/mining-sets/")
+        print(f"Loading mining candidates from v{version}/mining-sets/")
         print(f"  Found {len(candidate_files)} candidate file(s)")
         print()
 
@@ -405,9 +408,16 @@ def add_special_tokens_to_tokenizer(tokenizer):
     return num_added
 
 
-def get_dataset_features() -> Features:
+def get_dataset_features() -> Any:
     """Return the standard dataset features schema."""
-    return DATASET_FEATURES
+    from datasets import Features, Value
+
+    return Features({
+        'current_prompt': Value('string'),
+        'recent_messages': Value('string'),
+        'agent_system_prompt': Value('string'),
+        'label': Value('int64')
+    })
 
 
 # CLI interface for quick testing
