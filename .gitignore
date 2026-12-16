@@ -14,6 +14,9 @@ models/*/merged_model/
 !models/**/.gitkeep
 !datasets/**/.gitkeep
 
+# Ignore deployment data folders (weights downloaded separately from Hugging Face)
+deployment/**/data/
+
 # Experiment tracking & caches
 wandb/
 .cache/

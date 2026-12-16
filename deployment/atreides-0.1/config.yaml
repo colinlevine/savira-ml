@@ -1,0 +1,11 @@
+model_name: atreides-0.1
+python_version: py311
+resources:
+  accelerator: L4
+  use_gpu: true
+requirements:
+  - six==1.17.0
+  - accelerate==0.30.1
+  - einops==0.8.0
+  - transformers==4.57.0
+  - torch==2.9.0

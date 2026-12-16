@@ -104,6 +104,10 @@ savira-ml/
 │   ├── v1/{outputs,merged_model}/        # Runtime checkpoint & merged weight dirs (gitignored)
 │   ├── v2/{outputs,merged_model}/
 │   └── v3/{outputs,merged_model}/
+├── deployment/
+│   └── atreides-0.1/                     # Baseten Truss serving package (Qwen3-4B fp16 on L4 GPU)
+│       ├── config.yaml
+│       └── model/model.py                # ClassificationWrapper + prompt formatting + predict()
 └── pint-benchmark/                       # Lakera PINT benchmark harness + Atreides/GPT-5 runs
 ```
 
@@ -133,6 +137,23 @@ python3 helpers/merge_lora.py \
     --output models/v1/merged_model \
     --base-model Qwen/Qwen3-4B-Instruct-2507
 ```
+
+### Deploy with Baseten Truss (`deployment/atreides-0.1/`)
+
+[`deployment/atreides-0.1/`](deployment/atreides-0.1/) packages **Atreides (`Qwen3-4B`, `float16`)** for GPU serving on an `L4` via **Baseten Truss**. Model weights are gitignored and loaded from `deployment/atreides-0.1/data/`:
+
+```bash
+pip install truss
+
+# Place merged model weights + classifier.pt into deployment/atreides-0.1/data/
+# (or pull from Hugging Face if you have access)
+hf download colinlevine/atreides-0.1 --local-dir deployment/atreides-0.1/data
+
+# Deploy to Baseten
+truss push deployment/atreides-0.1
+```
+
+`Model.predict()` in [`deployment/atreides-0.1/model/model.py`](deployment/atreides-0.1/model/model.py) expects `{ "current_prompt", "recent_messages", "agent_system_prompt" }` and returns `{ "probability", "logit", "model", "created", "usage": { "input_tokens", "total_tokens" } }`.
 
 ---
 
