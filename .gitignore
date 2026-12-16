@@ -2,7 +2,7 @@
 .vscode
 logs
 
-# Model files and training outputs
+# Model weights, checkpoints, and training outputs
 models/*/outputs/
 models/*/merged_model/
 *.safetensors
@@ -10,30 +10,25 @@ models/*/merged_model/
 *.pt
 *.pth
 
-# Keep directory structure
+# Preserve empty runtime directory structure
 !models/**/.gitkeep
 !datasets/**/.gitkeep
-!thresholds/.gitkeep
-!manifests/.gitkeep
 
-# Ignore deployment data folders (model weights uploaded separately)
+# Ignore deployment data folders (weights downloaded separately from Hugging Face)
 deployment/**/data/
 
-# HuggingFace cache
+# Experiment tracking & caches
+wandb/
 .cache/
 __pycache__/
 *.pyc
-
-# Jupyter
 .ipynb_checkpoints/
 
-# Environment files
+# Local secrets, backup artifacts, and OS metadata
 .env
+.env.*
+*.bak.*
+*:Zone.Identifier
 
-# Legacy directories (to be cleaned up)
-merge-lora/merged-model/
-merge-lora/outputs/
-outputs/
-
-# Wheel files
+# Local wheel caches
 wheels/
