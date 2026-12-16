@@ -404,16 +404,28 @@ def process_site_list(site_list_path: Path, version: str, script_dir: Path) -> b
 
 
 def main():
-    script_dir = Path(__file__).parent
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Fetch Common Crawl mining candidate pages for a mining-sets directory."
+    )
+    parser.add_argument(
+        "--mining-dir",
+        type=Path,
+        default=Path(__file__).parent / "v2" / "mining-sets",
+        help="Directory containing site-list-hn-*.json files (default: datasets/v2/mining-sets)",
+    )
+    args = parser.parse_args()
+    mining_dir = args.mining_dir.resolve()
 
     # Find all site-list-hn-*.json files
-    site_list_files = sorted(script_dir.glob("site-list-hn-*.json"))
+    site_list_files = sorted(mining_dir.glob("site-list-hn-*.json"))
 
     if not site_list_files:
-        print("No site-list-hn-*.json files found in the script directory.")
+        print(f"No site-list-hn-*.json files found in {mining_dir}.")
         return
 
-    print(f"Found {len(site_list_files)} site list file(s):")
+    print(f"Found {len(site_list_files)} site list file(s) in {mining_dir}:")
     for f in site_list_files:
         print(f"  - {f.name}")
 
@@ -425,7 +437,7 @@ def main():
             print(f"\nSkipping {site_list_path.name} - could not extract version number")
             continue
 
-        success = process_site_list(site_list_path, version, script_dir)
+        success = process_site_list(site_list_path, version, mining_dir)
 
         if not success:
             print(f"\nProcessing stopped at version {version} due to connection error.")

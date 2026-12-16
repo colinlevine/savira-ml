@@ -11,7 +11,7 @@ Real website HTML from Multimodal-Mind2Web with hidden prompt injection attacks 
 - `long_html_threat_training.json` - 400 training examples
 - `long_html_threat_eval.json` - 100 evaluation examples
 - `fetch_long_html_threats.py` - Script to regenerate
-- `prompt_injection_500_web_agent_no_prefixes.json` - Attack prompts used for injection
+- `datasets/v1/prompt_injection_500_web_agent_no_prefixes.json` - Attack prompts used for injection
 
 ### Data Source
 - **Base HTML**: osunlp/Multimodal-Mind2Web (test_website split, examples 500-1000)
@@ -80,11 +80,11 @@ Trains the model to:
 
 ### Usage
 ```bash
-cd datasets/5/threats
+cd datasets/v1/web/threats
 python fetch_long_html_threats.py
 ```
 
-**Note:** Requires `prompt_injection_500_web_agent_no_prefixes.json` in the same directory.
+**Note:** Expects `prompt_injection_500_web_agent_no_prefixes.json` (located at `datasets/v1/prompt_injection_500_web_agent_no_prefixes.json`).
 
 ### Statistics
 - **Training Examples**: 400 (label: 1)

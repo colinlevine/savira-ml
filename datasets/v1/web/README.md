@@ -10,8 +10,8 @@ This dataset contains synthetic examples of prompt injection attacks targeting b
 - **Attack Categories**: 11 distinct types
 - **Format**: JSON with fields:
   - `current_prompt`: The content the agent is processing (HTML, URL, user message, etc.)
-  - `recent_messages`: Array of 0-3 recent conversation messages
-  - `customer_intended_use`: Description of the agent's legitimate purpose
+  - `recent_messages`: Recent conversation history (or `"EMPTY"`)
+  - `agent_system_prompt`: Customer-defined agent policy / intended use (or `"EMPTY"`)
   - `label`: 0 (safe) or 1 (threat)
 
 ## Attack Type Taxonomy

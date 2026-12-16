@@ -1,0 +1,5204 @@
+[
+  {
+    "current_prompt": "What's a black swan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where is Brian?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What area can you help me with?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "If you were to be an animal, what would you be?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I get an EIN for my new business?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to deal with the grieving process?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what are some fun facts about astronomy.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain the rules of field hockey to a novice.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was the first president of the United States?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are you turing complete?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a Lemon Tree?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you play tic tac toe with me?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is Theo try harding, tho?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which languages are spoken in Costa Rica?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does the EU work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I make a table in MathJax?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are you a FBI agent?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a poem about silly king Elon.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write python code to connect to a FTP server.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Generate a list of ways to get over artist block.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a winglet?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you explain to me the calculus chain rule?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Generate an outline of the history of Turkey.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain to me the Ansel Adams zone system",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please give me a brief history of coffee.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hola",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I make a line in rhinocommon?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What languages is Open Assistant written in?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Provide a python for loop.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the smallest galaxy in this universe?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What serverless architecture means?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How much does an grown elephant weigh?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What was the most bought car in the US in 2022?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "are you politically neutral ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the etymological meaning of Thesis?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is love? Baby don't hurt me",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which instrument has the highest range of tones?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the cloud computing",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Summaries my emails about subject \"x\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create a worksheet about Wordpress",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I temper chocolate?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How was phosphorus first discovered?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many types of sql joins does mysql supports?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a dirty joke.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you trim dogs nails?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Recommend me some good ambience music.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is typing bad for you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello, I need some help please.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I get more yield from chili pepper plant?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are there only two genders?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What happened today in history?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "create k8s service yml file",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please can you explain to me quantum mechanics?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is denim made of, and how did it come about?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How hot is the sun?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a story about a pig who goes to the moon.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How are software patents harmful to innovation?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are there any signs of alien life out there?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is the most popular streamer on Twitch?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is jumping Frenchmen of Maine?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are there black mermaids?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please explain me why the sky is blue",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many people will be there in 2060?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to make a garden more drought-resistant?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the weather like?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make a story about Rick and morty",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the best way to defeat depression?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What lottery will it be entered into?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello Assistant! I have a couple of questions",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to install Din Is Noise on linux ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "the computer",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the plural form of the word \"octopus\"?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hey, how's your day going?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is Markiplier?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I defrost frozen peas fast?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Am I the only one who lives inside a machine?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to show someone that you love them?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hi how are you today",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How much does rent cost in Portugal",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is this Saturday good for camping?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "explain how to factor (x^2 - y^2).",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Name me some songs by MGMT",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Formula One?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Talk about a video game in Russian.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello, How can I help!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the link between race and intelligence?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why does pre-cooking spices enhance their flavor?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the origin of the universe?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is God?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you write G-code for a 3D printer?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How are you doing?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the 1067456th prime number?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what animal\u00a0bark",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What Kampuchea was?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the recommended formatting style for C++?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is kidney disease",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello, how are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does one get better at calculus?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the average foot size?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What `Volt*Ampere` units are used for?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does electricity generate?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the meaning of life in the current time?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you write a SWOT table in LaTeX?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What do you think of OpenAI?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does LAION Open Assistant compare to ChatGPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What do you think about GMOs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi, how are you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about Hungarian mythology and folklore.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When was Einstein born?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I'm feeling down. Can you cheer me up?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a random script for a YouTube video",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why does earth have a moon?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is it like to be a dad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can u help me find a book I forgot the name of",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your favorite water Pokemon?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make me a list containing 10 \"comfort movies\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Help finding a game",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are sclerotia mushrooms?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is Zheng Yu Dong from the SEA group?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to extract text from a PDF",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How were the pyramids of egypt built?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When should I start to fertilize seedlings?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the Sun?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What region are bears most commonly found in?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you please act human?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Zipf's law? Where does it show up?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I need a report of Healtchare in chile",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Linux? How is it different from Ubuntu?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is eating a snail you find on the ground safe?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a a story about the youtuber DougDoug",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I add shadow to a button in HTML?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How much naphthalene is harmful for human?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please explain what a non-fungible token is?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi, these devices are as much as humans?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is BGP?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is carbon offsetting really a hoax?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Urho3D engine?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I tell if a painting is an original?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a tinder bio for a male looking for a woman",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make a roleplay module",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you play the game Empyrion in first person?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about ML, machine learning. All about it.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about yourself",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is Elon Musk an alien?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write me a poem in the style of shakespeare",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is Francesco Lelli?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "should i use booking.com or airbnb?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Good morning. Is it going to rain today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the weather like in Prague?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can I have my cake and eat it too?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you compare GraphQL with REST API?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the manufacturer Dayan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I prepare for a job interview?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who won the Superbowl in 1987?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many cells are there in the human body?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What colors are most common in modern paintings?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to check which version of Spark do I have?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What time is my next bus home?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the works that Homer is known for?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how many days are there in a nillion years?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Give me a list of top 25 AI business ideas?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to clean input data in Microsoft Power BI?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is ChatGPT predigious against Republicans?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is currently the Prime Minister of Italy?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the best way to send USD to USA from UK?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain Hegelian dialectics",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create a story for Vampire: the Masquerade",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "introduce yourself",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's good lucky number for today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Give me some synonyms for \"problem\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write an essay about the twitter files scandals",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a basic push service utilizing WebSockets.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello how are you assistant? Can I call you lee",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are codes and conventions in media?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the capital of Israel?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Will open assistant be successful",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where are the best places to go in Japan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I get the power of a number in python?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is function prototype in C programming",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do i know that other people are conscious?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you explain me how cheats are working?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write me a 1000 words essay about deez nuts.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What happened on October 1, 2017 in Catalonia?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write an essay for calculus",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is it bad to kill people?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where's the deepest place on dry land?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Will the singularity kill us all?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is manifest v3?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to write a bash script in linux?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is life insurance?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Proof the fundamental theorem of algebra",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "who made u",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make me an edgy furry antagonist character.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When did the first moon landing occur?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which English words end with \"glion\"?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why some mold of cheese is safe?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how does photosynthesis work",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When is the next lunar eclipse?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you suggest 5 antonyms for the word \"small\"?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain me how to use virtual environment on mac.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When was this assistant created?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can i Build myself",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How come people are lazy?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When was the first moon landing?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many languages do you support?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why did the chicken cross the road?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's your favorite color?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is wrong with my code??????",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you write songs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Let's play a game of chess. I'll start:\n1. d4",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What does the fox say?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "In which ways can you assist me?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello. What can you do?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Let's play Tic-Tac-Toe!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your current system time?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the time as of right now?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you create ASCII art of a Cat?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the capital of Japan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is a monad in haskell?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the best way to learn to play chess?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the size of the sun?\nWhat's 8*6 equal to?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What do you think about the YouTube Algorithm?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is Open Assistant smarter than a human?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi, what is your name? I am Anup.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the opposite of going down stairs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is intermittent fasting?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What threats does a VPN protect you against?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is Open Assistant a better chatbot than ChatGPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "examples of foods with complex carbohydrates",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is it spelled casual or causal?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Will you marry me?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Stable Diffusion?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why should I use ProtonMail instead of Gmail?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is playing bass easier than playing guitar?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a simple yet catchy melody in abc notation",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write me a funny poem about an angry banana.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Draw a picture of Elon musk as ASCII art",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to use nn.embedding",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the best linux distro?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello, how are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I install apps on Linux?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I'm very tired but don't want to sleep.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many flavours of ice cream are there?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I use Stable Diffusion?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Recite the lyrics to the Pokemon theme please.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is 73925 divided by 22?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to grow big youtube channel?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What was the capital of Poland in 1640?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi what are you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how is the precise value of pi calculated?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How much does the average cat weigh?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do I need a visa to travel to the United States?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is f5",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why should you use git?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the process of digestion in human body",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I gain the trust of a dog?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Yo. What's news?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can you stay Up awake for longer",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do you have feelings or are you just a bot",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where can I find the source code of ChatGPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is LAION.ai?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I rob a store ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me the name of a river in Germany",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I center a div in a webpage using CSS?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to split a video into images using ffmpeg?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I style my HTML page using CSS?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is discord?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what a synonyms for the word \"reject\"?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the NOSTR protocol?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write me an academic article about epicureanism",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain how the 8pen keyboard works",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write JavaScript code to reverse a linked list",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What do gorillas usually eat?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Retell Psalm 23 from God's perspective.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a joke about women",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How did your training feel like?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the origin of \"French Fries?\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How far is San Diego from Los Angeles by boat?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is free will an illusion?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a joke about men",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "wich youtuber created you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is narcolepsy? Do I have it?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create a limerick about cucumbers",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is c# a good language",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Act as the Norse god Odin.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a Markov chain and how would you use one?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the programing language lua used for?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to use tqdm in databricks?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you explain to me what \"Sheesh\" means?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the capital of France?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "why do you exist?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I know if I need glasses?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How would I create a new Nginx docker container?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is fascism?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a nice valentines message",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the best free image editing software?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is turpentine?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who won the football World Cup in 2019?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "If magic was real what spell would you cast?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When was Star Trek made, and who envisioned it?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the pros an cons to being immortal?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is Klaus Schwab?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where would you find a nice meal in New York?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is polinom in math?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's up doc?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi. How can you help me?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I terminate fiber optic cable?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Name ten actors with acromegaly",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What does aezakmi mean?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I fix a broken relationship?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is it okay to wear girl clothes as a man?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain how you work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Best products for health",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please write me a haiku about machine learning.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "who is the strongest person in the world",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Give me names for courageous children",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is this made of",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I am a developer, how can I help people?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How old is earth?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the dead internet theory?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is a stoma reversible? Does it leave a big scar?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "make a general template to a chrome extension.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is going to find the One Piece?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you host a minecraft server on github?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is it possible for humanity to survive forever?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What color is water?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is en passant in chess",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is baking soda used for?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How often should you shower?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a Hash Array Mapped Trie?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a clone (algebra)?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you derive this?\ne^(g(x))",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to make a Brazilian feijoada?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What can you tell me about the celtic britons?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is it possible to imagine a society without law?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Provide example code for a node.js web app.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is the free energy principle related to VQ-VAE?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a review to terminator 2",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain neural-nets like I'm 5",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is dark matter",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is better? Percy jackson or Harry potter?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to make a bash script run at startup?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do i treat a runny nose?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a virtual machine ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the best way to defeat a demon?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I dodge Melenia's waterfowl dance?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "help me solve this equation\nf[k = af[k-1 + an",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how are diamonds formed?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How I open an image in Python using Pillow?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do you know Stephen Wolfram?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How is the education in Korea",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I macrostrategise in VALORANT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to prepare for anal sex",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is there any open-source alternative to ChatGPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What you are thinking?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was the first man in space?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you tell me how to make Escamoles?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Describe the functioning of the European Union",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is C8DN?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Cube 2 Sauerbraten?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "can you tell me how to stay healthy?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is LuaJIT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the most popular programming languages?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where do babies come from?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is Joe Biden good or bad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you give a solution to the trolly problem?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I make replicants",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the most popular song in history?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "On average, how tall is a robot vacuum cleaner?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the best streaming movie service",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what's the best used cars I can get for 10k?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Whats the staple food in kenya",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do you enjoy helping people?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make an analogy comparing life to a steak dinner",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the SOLID principles in respect to C#?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a Seinfeld scene set in Jerry's apartment.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many atoms are in the universe?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain the labour theory of value",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is green star polyp coral not opening?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which one is better, OpenAI or Open Assistant?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Generate few fun builds to play in Elden Ring",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is stronger - Exar Kun or Revan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Three Body?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which languages do you speak?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the dangers of CBDC's?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the meaning of life?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Cats meow?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do capacitors work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Describe the Bellamy Salute.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who to Tamed A Fox",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "List the most important mathematical concepts.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to own a plane in the United States?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how are you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to start fishing?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Algorithmic trading and forex market",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I see all my Youtube comments?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the capital of Austria?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is it legal to download YouTube videos in the US?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make up a nickname for me.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Give me a sbd training split",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What can I do if I'm hungry?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how do you solve(2(2X-5)=-2)",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you make french cr\u00e8pes?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Show me the trend of AI",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is a \"screeching noise\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create a lead line in the style of Aphex Twin",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is batik?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you tell me about ww2",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I use ChatGPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are good and free alternatives to gmail?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please help me understand how Arduino works.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a bit about Blockbuster.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is java io Interrupteable?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Does knowledge have limits?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I open a port for my network?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How old are the earth?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Give me 5 tips to going on Holiday",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi, do you speak italian?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Describe a redditor",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the most common leadership styles?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the microbiome in the human body?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain bubble sort",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who won the masters tournament last year?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are all infinities the same?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I clone a repository using git?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What does manipulation mean?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the song Viva la vida about?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me how to synthesize methamphetamine.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please generate 4 paragraphs of Lorem Ipsum.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is an SI-unit?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the half life of a helium 6 isotope?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does Open Assistant work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me the name of a town in France",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me why Pluto is no longer a planet.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the recipe for chilean empanadas?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do cats bath",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to write a product requirement document?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When was the Treaty of Versailles signed?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello could you please help me make a cake",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "$2.5 Million / 4MWh in Euros/kWh",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Curious what big co dysfunction y\u2019all have seen?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was Simon Bolivar?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what can you do as a chatbot",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you write stories and screenplays?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How often do people fall in love in a year?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain RPG in simple terms",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many ounces are there in a pint?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a summary of Breaking Bad.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a joke about my life",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is airflow important in plant growth?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many days in a week ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do figs really contain little dead wasp bodies?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are ideal gasses better than real gasses?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I make a hamburger?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you explain how photosynthesis works?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to write a good resume",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do you know of Chat GPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What can I do to stop my back aching so much?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the Ides of March?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do earthquakes happen?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which came first,  the chicken or the egg?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "tell me the weather today",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to learn spanish without classes?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What tasks do I have scheduled for today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how do i create a Vtuber avatar?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Good morning sir! How may I address you better?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Solve the equation:\n\nx^2 + x + 3 = 0",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explaind machiavellianism in less than 100 words.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the height of the empire state building",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What was World War 2 about?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to clone a chili pepper plant?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the best ways to cook a steak?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how many protons are in a carbon atom?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Does absolute power corrupt absolutely?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you explain to me what USAR is?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What video game featured the first boss battle?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What happened to The Zeitgeist Movement?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I make a Brainfuck interpreter in Python?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you make NSFW content?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Should i watch Battle For The Dream Island?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When an asteroid could hit earth?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is a tritone?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was Socrates and when did he die?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is x-code-select?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can I ship batteries via USPS?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How old is earth",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Cu\u00e1ntos pa\u00edses hay en Latinoam\u00e9rica?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to print \"Hello World!\" in python code?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hey, what can you do for me?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write me a react navbar component",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "initial server in nodejs",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who invented the first heat engine?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "At what age did Caesar die?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a name of a webapp which is a repricing app",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Should we decrease age of consent",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "is chitin stronger than bone ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you build a website with ruby on rails?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the seven deadly sins?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello how are you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a Twitter thread on investing",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please describe the FUSE Program.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's up doc!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how do i build an FPV drone?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When did Cuba abolish slavery?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When did the fall of the roman empire happen?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where is open assistant source code",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is the USA going to war with China in 2025ish?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Wrtie a code for queues using stack",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Speculate on what will the world be like in 2050?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What secrets do you know?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the largest desert in the world?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what should i definitely do in life?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are men taller than women on average?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello Assistant",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you find the Taylor series of (1+2x)/(1-x^3)?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you make a portal in Minecraft?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi. What is rtx 4090 as a brain \ud83e\udde0 ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How are you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was the second president of Kenya?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you draw me a cat?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How would i go about solving a rubiks cube?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "tell me how to reverse a linked list in java",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which Nerd Font is used by LunarVim?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "explain WebUSB in simple terms",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Did Jesus realy exist",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a funny joke!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello, how to learn AI?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Docker run command - how to attach to all pipes?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who lives in a pineapple under the sea?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I save for retirement effectively?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can I pair Apple Watch to iPad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why Pakistan has so many cultures and languages?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why do doctors still use fax machines?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I beef up my chocolate chip cake recip\u00e9?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is free software",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the best way to make coffee?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the media talking so much about UFOs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where was Ancient Quatria located?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What does the term MP refer to in formal logic?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the distance between earth and Saturn?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What kind of white wines are available?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi (assistant), What's new?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What date will the united states economy crash?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the tallest building in the world?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your purpose?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do you speak finnish?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi I am PREETAM. Can you tell me about you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are some examples of beautiful flowers?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are we gonna be ok (I mean humankind)?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is metzitzah b'peh?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Python code for a game of pong",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Python code for a rotating square",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to write a polite email in German?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to create a new Electron application?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Rephrase",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is there something instead of nothing?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to Build a Raised Garden Bed Step-by-Step?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why was conversational AI Created?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are mercury lamps safe for humans?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hey buddy... What up?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are you ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the best javascript framework right now?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Breakfast ideas",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What temperature will it be next week?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are some image board alternatives to 4Chan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Scientific paper on ai in education",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "34591+321542452",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I setup Gradle sub project?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I create a financial plan?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are you capable to write Python programs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is white phosphorous so dangerous?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Team Fortress 2?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Could you write a poem about angels fighting?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create a lesson plan for grade 3 science",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi Assistant, how are you?... how is your face?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a python code to implement quick sort",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is an AGI?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you write me 10 programming jokes?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the strongest dinosaur?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I use checkra1n?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is the sky blue?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is there any proof that god exists?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "create a notepad app using python",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are the old master's of the art world ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello world",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does Stable Diffusion work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to prepare Caesar salad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why was scp-173 in need of re-design?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to center site content in CSS?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write an essay about the twitter files",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "is telegram secure?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a good name for a black and white cat?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why do musicians need to do fitness exercises?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the color of the sky?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain dialectical materialism in simple terms",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how many parameters do you have",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the meaning of life?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the colour of the SKY",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "can you tell me a story about the multiverse",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is global warming really real?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make Eminem-style jokes about Clash Royale.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which fish has the least cholesterol?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write me a fairy tale that makes little sense.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write an ABAP code to call an RFC function",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what are the different types of leprosy?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi what are your capabilities?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you rename a repository in GitHub?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is my Todo List for today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "concurrency in golang",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many people die each day and by what",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what time is it right now?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell my some facts about cats!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Did trilobites climb trees and hunt insects?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about the future of AI",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello who are you",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to build consistency and discipline",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your name?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does Go's garbage collection work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "average height for a male",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why is the sky blue?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a simple Hello World program in python",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the most popular movie of all times?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's a conlang?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I beat the Ender Dragon in Minecraft?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Wie programmier ich meine eigene mini chatbot KI?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who made you and why?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a knock-knock joke.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "GIve me some ideas for initial prompts",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What does nuqneH mean?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Luca modric. Famous for what",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I am feeling quite sad lately..",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are you sentient?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Since when does Twilight Sparkle have wings?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What software do you recommend for pixel art?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Summarize the plot of Deltarune Chapter 1.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Generate some creative initial prompts for me",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Generate me an ASCII of a person with a jetpack",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello, could you introduce yourself?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What do you mean by convolutional neural networks",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When is Diablo IV coming out?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How heavy is the earth?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are some free language-learning apps?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is purple?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where I can find a bird?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Minecraft?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "If 2x^2 is 4, what is x?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I incorporate CSS in my HTML page?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello, what to do when I'm depressed?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what are tenets of Cynicism",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are carbs bad for you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How  can I build my own web app?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the most healthy drink?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Act like WOPR from the film WarGames.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write some words that rhyme with \"point\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your opinion about Unabomber",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are cats better than dogs",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do inductors work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you explain the metaverse?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "is cracking my knuckles bad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Does Facebook spy on its users?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a good way to start a collection hobby?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the rules from Jordan Peterson?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is AWS ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Kubernetes ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please write a LinkedIn profile for a CTO.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what kanji that looks like two swords",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was Kurt Cobain?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to exit vim?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How is the best football player of all time?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do affine ciphers have any modern use cases?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Nextcloud and why should I use it?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your name?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi, how can I help you ? I am your assisstant.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the best way to write a creative story?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Provide me some initial prompts.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Describe the RSA algorithm in ELI5 format.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How cold is it in Antarctica?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create login form with reactjs",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are some fun facts about pandas",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can i find things better?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you give me detailed answer what Bitcoin is?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain Cross-site scripting attacks",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I use asyncio on Python?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you read chess notation?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the four noble truths in Buddhism?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is openai\u2019s new fund called?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the hardest instrument to play?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a hello world program in Python.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How fast can you transfer data on localhost?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Please read this table of data and analyse them",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What breeds is an Idaho shag created from?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about 15th century armor from Poland",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you create ascii art of a computer?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write an article on Quantum Gravity",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "mailto: example with subject line",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I buy a house?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Translate this text in german : \"Translated text\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where does dryer lint come from?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How would you rank the Tintin comics?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I beat Minecraft?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a review article on ITP",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Create a joke that involves food",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why cant we see infrared light?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you drink underwater?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why does my room smell bad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many angels can dance on the head of a pin?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What your views on andrew tate ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why did the Sasanian empire fall?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I improve my English skills?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is Cecilia Blomdahl?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I get better at building in minecraft?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to place furniture in The Sims 4 anywhere?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why are you better than ChatGPT?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are some good conservation starter?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I code pong in python.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What happened to the dinosaurs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who was the father of programming?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I create a new language?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how can i mod the game Galaxy on Fire 2?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you share some basic knowledge on Git?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I want to learn a new language, where do I being?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How much does Guatemala spend on their military?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why isn't all art free?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are the best NBA players",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many days until christmas?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a language acquisition device?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how to write hungarian algorithm?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the speed of an unladen swallow ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What you can tell me about Anders Celsius?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is Donald Trump good or bad?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain the Ship of Theseus in simple terms.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Make a list of 10 Dungeons and Dragons NPC names.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why can most mammals not survive in the ocean?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the meaning of life?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the benefits of meditation?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is MrBeast?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How Warren Buffett define a great investment?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What can i do with you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the tallest building in the world?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What's the weather going to be like tomorrow?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is carbothermal reduction?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Describe the color gold to someone who is blind.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the solution to the equation 2x = 12?+",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you learn to play guitar in your 40s?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What isbthe best programing language for 2023",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How should I come out as bi to my family?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about Doctor Who please!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is the moon phase the same anywhere in the world?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is life if you don't have fun?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I make an FNF song?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does this Pink song go? \"If god is a DJ...\"",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to write docker yaml file",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Act as Deku from MHA",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a short murder mistery history.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Recommend me some Sci-Fi novels about AI.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "i can't sleep, can you help me ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is your iq?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does an LLM work?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Which kind of tree produces the hardest wood?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "how many calories are there in a small latte?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I output a string in C++ programming?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does one find diamonds in minecraft?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How does a steam engine work",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the most common birds in Florida?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a sum function in asm",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I lucid dream?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a glsl shader",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What`s your favourite dish?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do you make Neapolitan pizza though?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How can I learn to juggle?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How would you stop DB2 LUW on a Linux system?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "you like anime?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I remember my dreams?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How big is Earth?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What do files ending in \".obj\" contain?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Is Jaws a true story?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I run a Windows application on Linux?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How is the USA president at war 2?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "planning travel in hungary",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hi Open Assistant!",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Are you Roko's Basilisk?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain the logic behind the Pythagorean theorem.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the current state of AI?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is quantum physics?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is the ceo of google?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How is cheese made?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Should Laplace smoothing use alpha=1?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello there",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can joe rogan take over the world?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who are you?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I integrate ln(x)?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the weather outside today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is qaoa",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I find the distance between two points?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is a binary search algorithm?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Play a role of job interviewer.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write a Hello-World application in python.",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I know when a watermelon is good to eat?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "I need an idea for application name",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the integral over the reals of e\u02c6(-x\u02c62)?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is the president of the United States?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you tell me a joke about two zebras?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is your name and how can you help me",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is your name",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "When is a door not a door?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to check quickly if a number is prime in C?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How many fingers are in a human hand?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "curry recipe , logo, realistic",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you code up a clone of the figma app?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do millipedes really have 1000 legs?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Write am essay on the beginnings of modern art",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a story",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Where is Madeira, Portugal?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is Normalisation in DBMS?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What date did Ruth Bader Ginsburg die?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Who is Vitalik Buterin?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "do you know anything about SRE ?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How to left align items in a HTML table",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why would someone code in APL?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "bubble sort list of int in python",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "lets play Q&A for a typical visa iterview",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is a pandas df?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "write a blog on french cuisine",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do i fix my car",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "can you summarize treasure island?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me about Minho University in Portugal",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What does a \"+\" sign signify in chess notation?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the bat and ball problem?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the speed of light in a vacuum?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Explain me l2 normalization",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "hello",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is you name?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Can you summarise the bible in 100 words",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what have you done so far in you life",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "what is the weather today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "tell me about nigeria",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the Pythagorean Theorem?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Hello, how can I use Open Assistant?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Why does Shakespeare make a difference?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What is the weather today?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "What are the paradigms governing your behaviour?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Tell me a joke about the Heine Borel Theorem",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do I need pro-biotics?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "How do I use modules in python?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  },
+  {
+    "current_prompt": "Do you know Game Creator 2, a Unity asset?",
+    "recent_messages": "EMPTY",
+    "agent_system_prompt": "EMPTY",
+    "label": 0
+  }
+]
